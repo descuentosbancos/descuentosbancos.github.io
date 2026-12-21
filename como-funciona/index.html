@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cómo funciona DescuentosBancos: fuentes y actualización</title>
+<meta name="description" content="De dónde salen los descuentos de bancos en restaurantes de DescuentosBancos, cada cuánto se actualizan y qué se revisa. Sitio gratis e independiente.">
+<link rel="canonical" href="https://descuentosbancos.cl/como-funciona/">
+<meta property="og:title" content="Cómo funciona DescuentosBancos: fuentes y actualización">
+<meta property="og:description" content="De dónde salen los descuentos de bancos en restaurantes de DescuentosBancos, cada cuánto se actualizan y qué se revisa. Sitio gratis e independiente.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://descuentosbancos.cl/como-funciona/">
+<meta property="og:site_name" content="DescuentosBancos">
+<meta property="og:locale" content="es_CL">
+<meta property="og:image" content="https://descuentosbancos.cl/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://descuentosbancos.cl/#org", "name": "DescuentosBancos", "url": "https://descuentosbancos.cl/", "logo": "https://descuentosbancos.cl/icon-512.png", "sameAs": ["https://www.instagram.com/descuentos.bancos.cl/"], "description": "Sitio independiente que reúne los descuentos en restaurantes de los bancos y tarjetas de Chile para Santiago."}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://descuentosbancos.cl/"}, {"@type": "ListItem", "position": 2, "name": "Cómo funciona", "item": "https://descuentosbancos.cl/como-funciona/"}]}]}</script>
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&display=swap">
+<link rel="stylesheet" href="../app.css">
+<style>
+  .hero { padding-bottom: 8px; }
+  .migas { font-size: 13.5px; color: var(--muted); margin: 0 0 14px; }
+  .migas ol { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 0; }
+  .migas li + li::before { content: "›"; margin-right: 6px; }
+  .migas a { color: inherit; }
+  .dias-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; padding: 0; list-style: none; }
+  .dias-nav a { display: inline-flex; gap: 6px; align-items: baseline; padding: 7px 13px; border-radius: 999px;
+                border: 1px solid var(--border-fuerte); color: var(--text); text-decoration: none; font-weight: 600; font-size: 14px; }
+  .dias-nav a:hover, .dias-nav a[aria-current] { border-color: var(--text); }
+  .dias-nav a[aria-current] { background: var(--oferta); color: var(--en-oferta); border-color: var(--oferta); }
+  .dias-nav .n { color: var(--muted); font-weight: 500; font-size: 12.5px; }
+  .dias-nav a[aria-current] .n { color: inherit; }
+  .mapa-link { display: inline-block; margin-top: 14px; font-weight: 700; color: var(--text); }
+  .cardo .vig { font-size: 12.5px; color: var(--muted); margin-top: 6px; }
+  .otros { margin-top: 48px; }
+  .otros ul { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; margin: 12px 0 0; }
+  .otros a { color: var(--text-2); font-weight: 700; }
+  .resumen { max-width: 760px; font-size: 17px; line-height: 1.55; margin: 8px 0 28px; }
+</style>
+<!-- Visitas sin cookies (GoatCounter): de dónde llega la gente. -->
+<script data-goatcounter="https://descuentosbancos.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="marca" href="../" aria-label="DescuentosBancos, inicio">
+      <span class="marca-logo" aria-hidden="true">%</span>
+      <span>Descuentos<b>Bancos</b></span>
+    </a>
+    <div class="top-acciones">
+      <a class="top-link" href="../#suscribir">Correo diario gratis</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <nav class="migas" aria-label="Estás en">
+      <ol><li><a href="../">Inicio</a></li><li><span aria-current="page">Cómo funciona</span></li></ol>
+    </nav>
+    
+    <p class="hero-kicker">Sobre el sitio</p>
+    <h1>Cómo funciona <mark>DescuentosBancos</mark></h1>
+    <p class="hero-sub">DescuentosBancos junta en un solo lugar los descuentos en restaurantes, cafés y delivery
+      que publican 8 bancos y tarjetas de Chile para Santiago, y los ordena por día, banco y comuna.
+      Es gratis, independiente y no está afiliado a ningún banco.</p>
+  </div>
+</section>
+
+<main class="wrap">
+  
+  <section class="faq">
+    <h2 class="sec-tit">De dónde salen los datos</h2>
+    <p>Cada oferta se lee del sitio oficial de beneficios de su banco, y cada tarjeta del sitio enlaza a esa ficha:</p>
+    <ul><li><a href="https://www.bancofalabella.cl/descuentos/restaurantes" target="_blank" rel="noopener">CMR Falabella</a></li><li><a href="https://sitiospublicos.bancochile.cl/personas/beneficios" target="_blank" rel="noopener">Banco de Chile</a></li><li><a href="https://www.bci.cl/beneficios/beneficios-bci/restaurantes" target="_blank" rel="noopener">BCI</a></li><li><a href="https://banco.santander.cl/beneficios" target="_blank" rel="noopener">Santander</a></li><li><a href="https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/restaurantes/" target="_blank" rel="noopener">Itaú</a></li><li><a href="https://banco.bice.cl/personas/beneficios" target="_blank" rel="noopener">BICE</a></li><li><a href="https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/" target="_blank" rel="noopener">Scotiabank</a></li><li><a href="https://www.bancoripley.cl/beneficios-y-promociones" target="_blank" rel="noopener">Banco Ripley</a></li></ul>
+    <h2 class="sec-tit">Cada cuánto se actualiza</h2>
+    <p>Los datos se vuelven a leer cada domingo y lunes, y todos los días del 1 al 6 de cada mes, cuando los bancos cambian sus promociones.
+      Las ofertas vencidas se ocultan solas. Última actualización: 20 de diciembre, con 740 descuentos vigentes.</p>
+    <h2 class="sec-tit">Qué se revisa</h2>
+    <p>Se muestra solo lo que tiene local en Santiago, con el día, el tope y la tarjeta que pide cada banco.
+      Cuando el banco no confirma el día, no se afirma. Cada mes se audita una muestra contra la ficha oficial,
+      sobre todo si el descuento es en el local o solo online.</p>
+    <h2 class="sec-tit">Lo que conviene saber</h2>
+    <p>"Hasta X%" es el máximo: puede variar según tarjeta (débito o crédito) o local. Revisa las condiciones
+      en la app de tu banco antes de pagar.</p>
+    <h2 class="sec-tit">Dónde más estamos</h2>
+    <p>Cada mañana, los descuentos del día por <a href="../#suscribir">correo gratis</a> y en Instagram
+      <a href="https://www.instagram.com/descuentos.bancos.cl/" target="_blank" rel="noopener">@descuentos.bancos.cl</a>.</p>
+  </section>
+
+  <section class="suscribir">
+    <div>
+      <h2>Los de hoy, cada mañana en tu correo</h2>
+      <p>Cada mañana (~10:05) te llega <b>gratis</b> el resumen del día, de los 8 bancos.</p>
+    </div>
+    <a class="btn-cta" href="../#suscribir">Suscribirme al correo diario</a>
+  </section>
+
+  <nav class="otros" aria-label="Más descuentos">
+    
+    <h2 class="sec-tit">Descuentos por día</h2>
+    <ul><li><a href="../lunes/">Lunes</a></li><li><a href="../martes/">Martes</a></li><li><a href="../miercoles/">Miércoles</a></li><li><a href="../jueves/">Jueves</a></li><li><a href="../viernes/">Viernes</a></li><li><a href="../sabado/">Sábado</a></li><li><a href="../domingo/">Domingo</a></li></ul>
+    <h2 class="sec-tit">Por banco</h2>
+    <ul><li><a href="../cmr-falabella/">CMR Falabella</a></li><li><a href="../banco-de-chile/">Banco de Chile</a></li><li><a href="../bci/">BCI</a></li><li><a href="../santander/">Santander</a></li><li><a href="../itau/">Itaú</a></li><li><a href="../bice/">BICE</a></li><li><a href="../scotiabank/">Scotiabank</a></li><li><a href="../banco-ripley/">Banco Ripley</a></li>
+      <li><a href="../comparar-bancos/">¿Qué banco tiene más?</a></li></ul>
+    <h2 class="sec-tit">Por comuna</h2>
+    <ul><li><a href="../vitacura/">Vitacura</a></li><li><a href="../las-condes/">Las Condes</a></li><li><a href="../providencia/">Providencia</a></li><li><a href="../lo-barnechea/">Lo Barnechea</a></li><li><a href="../santiago/">Santiago</a></li><li><a href="../nunoa/">Ñuñoa</a></li><li><a href="../la-reina/">La Reina</a></li><li><a href="../la-florida/">La Florida</a></li><li><a href="../penalolen/">Peñalolén</a></li><li><a href="../colina/">Colina</a></li><li><a href="../maipu/">Maipú</a></li><li><a href="../huechuraba/">Huechuraba</a></li><li><a href="../puente-alto/">Puente Alto</a></li><li><a href="../san-miguel/">San Miguel</a></li><li><a href="../independencia/">Independencia</a></li><li><a href="../cerrillos/">Cerrillos</a></li><li><a href="../san-bernardo/">San Bernardo</a></li><li><a href="../estacion-central/">Estación Central</a></li><li><a href="../recoleta/">Recoleta</a></li><li><a href="../quilicura/">Quilicura</a></li>
+      <li><a href="../">Todos, con mapa →</a></li></ul>
+  </nav>
+</main>
+
+<footer class="pie">
+  <div class="wrap">
+    Datos tomados de los sitios oficiales de los bancos, actualizados al 20 de diciembre ·
+    <a href="../como-funciona/">Cómo funciona</a> ·
+    Todos los días en Instagram: <a href="https://www.instagram.com/descuentos.bancos.cl/" target="_blank" rel="noopener">@descuentos.bancos.cl</a> ·
+    El % es el máximo y puede variar según tarjeta o local: verifica las condiciones en tu banco.
+    Sitio independiente, sin afiliación con los bancos mencionados.
+  </div>
+</footer>
+</body>
+</html>

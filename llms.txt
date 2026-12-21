@@ -1,0 +1,55 @@
+# DescuentosBancos
+
+> Sitio independiente y gratuito que reúne los descuentos en restaurantes, cafés y delivery que publican los bancos y tarjetas de Chile para Santiago, por día, banco y comuna. Los datos se leen de los sitios oficiales de cada banco. Actualizado al 20 de diciembre: 740 descuentos vigentes.
+
+Sin afiliación con los bancos. El porcentaje es el máximo y puede variar según tarjeta o local.
+
+## Resumen por banco (diciembre 2026)
+
+- [CMR Falabella](https://descuentosbancos.cl/cmr-falabella/): 92 descuentos, 89 de 40% o más, máximo 40%, día con más: miércoles
+- [BCI](https://descuentosbancos.cl/bci/): 132 descuentos, 73 de 40% o más, máximo 50%, día con más: miércoles
+- [Scotiabank](https://descuentosbancos.cl/scotiabank/): 87 descuentos, 68 de 40% o más, máximo 50%, día con más: miércoles
+- [Banco de Chile](https://descuentosbancos.cl/banco-de-chile/): 203 descuentos, 58 de 40% o más, máximo 50%, día con más: martes
+- [Santander](https://descuentosbancos.cl/santander/): 70 descuentos, 56 de 40% o más, máximo 50%, día con más: miércoles
+- [Banco Ripley](https://descuentosbancos.cl/banco-ripley/): 64 descuentos, 51 de 40% o más, máximo 50%, día con más: jueves
+- [BICE](https://descuentosbancos.cl/bice/): 51 descuentos, 44 de 40% o más, máximo 50%, día con más: martes
+- [Itaú](https://descuentosbancos.cl/itau/): 41 descuentos, 35 de 40% o más, máximo 40%, día con más: miércoles
+
+## Páginas
+
+- [Todos los descuentos, con mapa](https://descuentosbancos.cl/)
+- [¿Qué banco tiene más descuentos en restaurantes?](https://descuentosbancos.cl/comparar-bancos/)
+- [Cómo funciona y fuentes](https://descuentosbancos.cl/como-funciona/)
+- [Descuentos en restaurantes los lunes](https://descuentosbancos.cl/lunes/)
+- [Descuentos en restaurantes los martes](https://descuentosbancos.cl/martes/)
+- [Descuentos en restaurantes los miércoles](https://descuentosbancos.cl/miercoles/)
+- [Descuentos en restaurantes los jueves](https://descuentosbancos.cl/jueves/)
+- [Descuentos en restaurantes los viernes](https://descuentosbancos.cl/viernes/)
+- [Descuentos en restaurantes los sábados](https://descuentosbancos.cl/sabado/)
+- [Descuentos en restaurantes los domingos](https://descuentosbancos.cl/domingo/)
+- [Descuentos en restaurantes en Vitacura](https://descuentosbancos.cl/vitacura/)
+- [Descuentos en restaurantes en Las Condes](https://descuentosbancos.cl/las-condes/)
+- [Descuentos en restaurantes en Providencia](https://descuentosbancos.cl/providencia/)
+- [Descuentos en restaurantes en Lo Barnechea](https://descuentosbancos.cl/lo-barnechea/)
+- [Descuentos en restaurantes en Santiago](https://descuentosbancos.cl/santiago/)
+- [Descuentos en restaurantes en Ñuñoa](https://descuentosbancos.cl/nunoa/)
+- [Descuentos en restaurantes en La Reina](https://descuentosbancos.cl/la-reina/)
+- [Descuentos en restaurantes en La Florida](https://descuentosbancos.cl/la-florida/)
+- [Descuentos en restaurantes en Peñalolén](https://descuentosbancos.cl/penalolen/)
+- [Descuentos en restaurantes en Colina](https://descuentosbancos.cl/colina/)
+- [Descuentos en restaurantes en Maipú](https://descuentosbancos.cl/maipu/)
+- [Descuentos en restaurantes en Huechuraba](https://descuentosbancos.cl/huechuraba/)
+- [Descuentos en restaurantes en Puente Alto](https://descuentosbancos.cl/puente-alto/)
+- [Descuentos en restaurantes en San Miguel](https://descuentosbancos.cl/san-miguel/)
+- [Descuentos en restaurantes en Independencia](https://descuentosbancos.cl/independencia/)
+- [Descuentos en restaurantes en Cerrillos](https://descuentosbancos.cl/cerrillos/)
+- [Descuentos en restaurantes en San Bernardo](https://descuentosbancos.cl/san-bernardo/)
+- [Descuentos en restaurantes en Estación Central](https://descuentosbancos.cl/estacion-central/)
+- [Descuentos en restaurantes en Recoleta](https://descuentosbancos.cl/recoleta/)
+- [Descuentos en restaurantes en Quilicura](https://descuentosbancos.cl/quilicura/)
+
+## Otros
+
+- [Correo diario gratis con los descuentos de hoy](https://descuentosbancos.cl/#suscribir)
+- [Instagram @descuentos.bancos.cl](https://www.instagram.com/descuentos.bancos.cl/)
+- [Datos en JSON](https://descuentosbancos.cl/data.json)

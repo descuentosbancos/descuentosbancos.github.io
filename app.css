@@ -1271,3 +1271,21 @@ body {
 .mp-txt span { font-size: 12.5px; color: var(--muted); }
 .mapa-preview::after { content: "© OpenStreetMap"; position: absolute; right: 8px; bottom: 5px;
   font-size: 10px; color: var(--muted); }
+
+/* ---------- Contenido que se lee sin JS (SEO): resumen, tabla y preguntas ---------- */
+.seo-resumen .resumen { max-width: 760px; font-size: 17px; line-height: 1.55; margin: 8px 0 20px; color: var(--text-2, var(--text)); }
+.seo-resumen > p a, .seo-resumen .faq a { font-weight: 700; color: var(--text); }
+.tabla-scroll { overflow-x: auto; margin: 8px 0 20px; -webkit-overflow-scrolling: touch; }
+.tabla-bancos { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 15px; background: var(--surface);
+                border: 1px solid var(--border); border-radius: var(--r-md); overflow: hidden; }
+.tabla-bancos caption { text-align: left; font-weight: 700; padding: 0 0 10px; color: var(--muted); font-size: 13.5px; }
+.tabla-bancos th, .tabla-bancos td { padding: 10px 14px; text-align: left; border-bottom: 1px solid var(--border); }
+.tabla-bancos thead th { font-size: 12.5px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 700; }
+.tabla-bancos td { font-variant-numeric: tabular-nums; }
+.tabla-bancos tbody tr:last-child > * { border-bottom: 0; }
+.tabla-bancos tbody th a { color: var(--text); font-weight: 700; }
+.faq { margin-top: 40px; max-width: 760px; }
+.faq h3 { font-size: 18px; margin: 22px 0 6px; line-height: 1.3; }
+.faq p, .faq li { line-height: 1.55; color: var(--text-2, var(--text)); }
+.faq ul { padding-left: 20px; }
+.faq .sec-tit { margin-top: 32px; }
