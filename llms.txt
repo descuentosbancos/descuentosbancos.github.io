@@ -1,6 +1,6 @@
 # DescuentosBancos
 
-> Sitio independiente y gratuito que reúne los descuentos en restaurantes, cafés y delivery que publican los bancos y tarjetas de Chile para Santiago, por día, banco y comuna. Los datos se leen de los sitios oficiales de cada banco. Actualizado al 20 de diciembre: 740 descuentos vigentes.
+> Sitio independiente y gratuito que reúne los descuentos en restaurantes, cafés y delivery que publican los bancos y tarjetas de Chile para Santiago, por día, banco y comuna. Los datos se leen de los sitios oficiales de cada banco. Actualizado al 21 de diciembre: 740 descuentos vigentes.
 
 Sin afiliación con los bancos. El porcentaje es el máximo y puede variar según tarjeta o local.
 
