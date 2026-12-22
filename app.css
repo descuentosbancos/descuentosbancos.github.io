@@ -67,7 +67,7 @@
    Mezclarlo con el color de TEXTO de la página resuelve ambos casos con una
    sola fórmula: en tema claro oscurece, en tema oscuro aclara, y siempre se
    aleja del fondo. */
-.cardo, .banco-sec, .dest, .barra { --tinta: color-mix(in srgb, var(--bcolor) 55%, var(--text)); }
+.cardo, .banco-sec, .banco-head, .dest, .barra { --tinta: color-mix(in srgb, var(--bcolor) 55%, var(--text)); }
 .chip { --tinta: color-mix(in srgb, var(--chipcolor) 46%, var(--text)); }  /* texto 13px: necesita más contraste que el 26px del % */
 
 * { box-sizing: border-box; }
@@ -335,13 +335,17 @@ body {
   font-family: inherit;
   cursor: pointer;
   white-space: nowrap;
-  transition: background .16s ease, color .16s ease, box-shadow .16s ease;
+  position: relative; z-index: 1;
+  transition: background .16s ease, color .16s ease;
 }
 .tab:hover { color: var(--text); background: color-mix(in srgb, var(--surface) 60%, transparent); }
-.tab.activo {
+/* La marca va en ::before para que pueda viajar de un día a otro (app.js),
+   por debajo del texto de las demás pestañas. */
+.tab.activo { z-index: 0; background: none; color: var(--en-oferta); font-weight: 750; }
+.tab.activo::before {
+  content: ""; position: absolute; left: 0; top: 0; z-index: -1;
+  width: 100%; height: 100%; border-radius: inherit;
   background: var(--oferta);
-  color: var(--en-oferta);
-  font-weight: 750;
   box-shadow: 0 1px 0 rgba(0, 0, 0, .12);
 }
 .tab .n {
@@ -1289,3 +1293,8 @@ body {
 .faq p, .faq li { line-height: 1.55; color: var(--text-2, var(--text)); }
 .faq ul { padding-left: 20px; }
 .faq .sec-tit { margin-top: 32px; }
+
+/* Copias de las tarjetas que salen al cambiar de día o filtro (app.js):
+   se desvanecen donde estaban, bajo la barra pegajosa (z-index 500). */
+.fantasmas { position: fixed; inset: 0; z-index: 2; overflow: hidden; pointer-events: none; }
+.fantasmas > * { position: absolute; margin: 0; box-sizing: border-box; transition: none; }

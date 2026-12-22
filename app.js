@@ -463,7 +463,123 @@ function centrarTabActiva() {
   tabs.scrollLeft = a.offsetLeft - (tabs.clientWidth - a.offsetWidth) / 2;
 }
 
-function render() {
+// ---------- Movimiento al cambiar de día o filtro ----------
+// pintar() rearma la página de golpe; render() la envuelve para que se
+// entienda qué cambió: la tarjeta que sigue se DESLIZA a su nuevo lugar, la
+// que sale se desvanece y RECIÉN AHÍ aparece la nueva (a la vez, los textos
+// se leían encimados). Solo se mueve lo que está
+// a la vista. Sin movimiento si la persona lo pidió en su sistema.
+const MOV = { desliza: 260, aparece: 180, espera: 70, sale: 100, curva: "cubic-bezier(.2, .7, .2, 1)" };
+const menosMovimiento = matchMedia("(prefers-reduced-motion: reduce)");
+let pintado = false, FANTASMAS = null;
+
+// Lo que se puede seguir de un dibujo al otro, por su data-k. Un banco puede
+// repetir el nombre de un local: se numeran.
+function piezas() {
+  const m = new Map(), veces = {};
+  for (const el of document.querySelectorAll("#destacados [data-k], #resultado [data-k]")) {
+    const n = veces[el.dataset.k] = (veces[el.dataset.k] || 0) + 1;
+    m.set(`${el.dataset.k}#${n}`, el);
+  }
+  return m;
+}
+const aLaVista = r => r.width > 0 && r.bottom > 0 && r.top < innerHeight;
+
+function render(mover = true) {
+  mover = mover && pintado && !menosMovimiento.matches && !document.hidden && !!document.body.animate;
+  const antes = piezas(), cajas = new Map(), anchos = {};
+  const tabs = document.getElementById("tabs"), corrido = tabs.scrollLeft;
+  const tabAntes = tabs.querySelector(".activo")?.getBoundingClientRect();
+  const enMapa = !document.getElementById("mapa-vista").hidden;
+  if (mover) {
+    for (const [k, el] of antes) {
+      const r = el.getBoundingClientRect();
+      if (aLaVista(r)) cajas.set(k, r);
+    }
+    for (const b of document.querySelectorAll("#stat-barras .barra")) {
+      anchos[b.dataset.banco] = b.querySelector("i").style.width;
+    }
+  }
+  pintar();
+  pintado = true;
+  tabs.scrollLeft = corrido;  // al rearmarlas volvían al lunes
+  // La tarjeta que no cambió se conserva tal cual (con su foto ya cargada):
+  // rearmarla hacía parpadear la foto.
+  const ahora = piezas();
+  for (const [k, el] of ahora) {
+    el._html = el.outerHTML;
+    const vieja = antes.get(k);
+    if (vieja && vieja._html === el._html) { el.replaceWith(vieja); ahora.set(k, vieja); }
+  }
+  if (mover) animarCambio(antes, cajas, ahora, { tabAntes, anchos, enMapa });
+}
+
+function animarCambio(antes, cajas, ahora, { tabAntes, anchos, enMapa }) {
+  FANTASMAS?.remove();  // si se toca otro filtro a mitad de camino
+  const mapaYa = !document.getElementById("mapa-vista").hidden;
+  if (mapaYa !== enMapa) {
+    document.getElementById(mapaYa ? "mapa-vista" : "resultado")
+      .animate({ opacity: [0, 1] }, { duration: MOV.aparece, easing: "ease-out" });
+    return;
+  }
+  // Se mide todo primero y se anima después: intercalar obliga al navegador a
+  // recalcular la página una vez por tarjeta.
+  for (const el of ahora.values()) el.getAnimations().forEach(a => a.cancel());
+  const nuevas = [...ahora].map(([k, el]) => [k, el, el.getBoundingClientRect()]).filter(x => aLaVista(x[2]));
+  const quedan = new Set();
+  for (const [k, el, r] of nuevas) {
+    const a = cajas.get(k);
+    if (a) {
+      quedan.add(k);
+      const dx = a.left - r.left, dy = a.top - r.top;
+      if (Math.abs(dx) + Math.abs(dy) > 1) {
+        el.animate({ transform: [`translate(${dx}px, ${dy}px)`, "none"] },
+          { duration: MOV.desliza, easing: MOV.curva });
+      }
+    } else {
+      el.animate({ opacity: [0, 1] },
+        { duration: MOV.aparece, delay: MOV.espera, easing: "ease-out", fill: "backwards" });
+    }
+  }
+  // Copias de lo que sale, quietas donde estaban, bajo la barra de filtros.
+  const capa = document.createElement("div");
+  capa.className = "fantasmas";
+  capa.setAttribute("aria-hidden", "true");
+  capa.inert = true;
+  for (const [k, r] of cajas) {
+    if (quedan.has(k)) continue;
+    const c = antes.get(k).cloneNode(true);
+    c.style.cssText += `;left:${r.left}px;top:${r.top}px;width:${r.width}px;height:${r.height}px`;
+    capa.appendChild(c);
+  }
+  if (capa.childElementCount) {
+    FANTASMAS = capa;
+    document.body.appendChild(capa);
+    const fin = capa.animate({ opacity: [1, 0] }, { duration: MOV.sale, easing: "ease-in", fill: "forwards" });
+    fin.onfinish = fin.oncancel = () => capa.remove();
+  }
+  // La marca del día viaja de una pestaña a la otra.
+  const tab = document.querySelector("#tabs .activo");
+  const t = tab?.getBoundingClientRect();
+  if (t && tabAntes && Math.abs(tabAntes.left - t.left) > 1) {
+    tab.animate({
+      transform: [`translateX(${tabAntes.left - t.left}px)`, "none"],
+      width: [`${tabAntes.width}px`, `${t.width}px`],
+    }, { duration: MOV.desliza, easing: MOV.curva, pseudoElement: "::before" });
+    // Su texto cambia de color recién cuando llega la marca.
+    const otra = document.querySelector("#tabs .tab:not(.activo)");
+    tab.animate({ color: [getComputedStyle(otra).color, getComputedStyle(tab).color] },
+      { duration: MOV.desliza / 2, easing: "ease-in" });
+  }
+  for (const b of document.querySelectorAll("#stat-barras .barra")) {
+    const i = b.querySelector("i"), w = anchos[b.dataset.banco];
+    if (w && w !== i.style.width) {
+      i.animate({ width: [w, i.style.width] }, { duration: MOV.desliza, easing: MOV.curva });
+    }
+  }
+}
+
+function pintar() {
   const hoy = hoyISOSantiago();
 
   // Comunas del día elegido, con su conteo. Va ANTES de filtrar: si la
@@ -510,6 +626,7 @@ function render() {
   for (const { bco, n } of porBanco) {
     const b = document.createElement("button");
     b.className = "barra";
+    b.dataset.banco = bco.nombre;
     b.style.setProperty("--bcolor", bco.color);
     b.setAttribute("aria-label", `${bco.nombre}: ${n} ofertas. Ver solo ${bco.nombre}`);
     b.innerHTML = `<span>${esc(bco.nombre)}</span>` +
@@ -639,7 +756,7 @@ function render() {
   dsec.hidden = top.length < 2;
   document.getElementById("destacados").innerHTML = top.map((d, i) => {
     const bco = BANCOS.find(b => b.nombre === d.banco);
-    return `<a class="dest" style="--bcolor:${bco.color}" href="${esc(d.url || bco.url)}" target="_blank" rel="noopener">
+    return `<a class="dest" data-k="d:${esc(claveFav(d))}" style="--bcolor:${bco.color}" href="${esc(d.url || bco.url)}" target="_blank" rel="noopener">
       <div class="dest-pct"><small>hasta</small><b>${d.pct}</b><span>%</span></div>
       <div class="dest-txt">
         <div class="nom">${sub(d)}${esc(d.comercio)}</div>
@@ -689,7 +806,7 @@ function render() {
     sec.id = "banco-" + bco.nombre.toLowerCase().replace(/[^a-z]+/g, "-");
     sec.style.setProperty("--bcolor", bco.color);
     sec.innerHTML = `
-      <div class="banco-head">
+      <div class="banco-head" style="--bcolor:${bco.color}" data-k="b:${esc(bco.nombre)}">
         <h2 class="nom">${esc(bco.nombre)}</h2>
         <span class="cnt">${total > del.length ? `${del.length} de ${total}` : del.length}
           ${total === 1 ? "oferta" : "ofertas"}</span>
@@ -746,7 +863,7 @@ function render() {
   }
   // Ya visible la lista: si la grilla tiene otras columnas que las supuestas,
   // se rearma con el tope correcto (5 filas).
-  if (!enMapa && alguno && columnas() !== cols) return render();
+  if (!enMapa && alguno && columnas() !== cols) return pintar();
   if (enMapa) renderMapa(items);
   escribirURL();
 }
@@ -1041,7 +1158,7 @@ function card(d, bco) {
         referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></span>` : ""}
       <span class="etq"><span class="hasta">hasta</span>${d.pct}<i>%</i></span>
     </div>`;
-  return `<article class="cardo con-foto" style="--bcolor:${bco.color}">
+  return `<article class="cardo con-foto" data-k="${esc(claveFav(d))}" style="--bcolor:${bco.color}">
     ${img}
     <button class="fav${fav ? " on" : ""}" type="button" data-fav="${esc(claveFav(d))}"
       aria-pressed="${fav}" aria-label="${fav ? "Quitar de" : "Guardar en"} favoritos: ${esc(d.comercio)}"
@@ -1276,7 +1393,7 @@ async function init() {
   let colsPrevias = columnas();
   addEventListener("resize", () => {
     const c = columnas();
-    if (c !== colsPrevias) { colsPrevias = c; render(); }
+    if (c !== colsPrevias) { colsPrevias = c; render(false); }
   });
 }
 
