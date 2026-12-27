@@ -1,6 +1,6 @@
 # DescuentosBancos
 
-> Sitio independiente y gratuito que reúne los descuentos en restaurantes, cafés y delivery que publican los bancos y tarjetas de Chile para Santiago, por día, banco y comuna. Los datos se leen de los sitios oficiales de cada banco. Actualizado al 27 de diciembre: 749 descuentos vigentes.
+> Sitio independiente y gratuito que reúne los descuentos en restaurantes, cafés y delivery que publican los bancos y tarjetas de Chile para Santiago, por día, banco y comuna. Los datos se leen de los sitios oficiales de cada banco. Actualizado al 27 de diciembre: 905 descuentos vigentes.
 
 Sin afiliación con los bancos. El porcentaje es el máximo y puede variar según tarjeta o local.
 
@@ -13,12 +13,17 @@ Sin afiliación con los bancos. El porcentaje es el máximo y puede variar segú
 - [Santander](https://descuentosbancos.cl/santander/): 70 descuentos, 56 de 40% o más, máximo 50%, día con más: miércoles
 - [Banco Ripley](https://descuentosbancos.cl/banco-ripley/): 64 descuentos, 51 de 40% o más, máximo 50%, día con más: jueves
 - [BICE](https://descuentosbancos.cl/bice/): 51 descuentos, 44 de 40% o más, máximo 50%, día con más: martes
+- [Banco Security](https://descuentosbancos.cl/banco-security/): 45 descuentos, 40 de 40% o más, máximo 50%, día con más: martes
+- [Cencosud Scotiabank](https://descuentosbancos.cl/cencosud-scotiabank/): 42 descuentos, 38 de 40% o más, máximo 50%, día con más: martes
 - [Itaú](https://descuentosbancos.cl/itau/): 40 descuentos, 35 de 40% o más, máximo 40%, día con más: miércoles
+- [BancoEstado](https://descuentosbancos.cl/banco-estado/): 37 descuentos, 31 de 40% o más, máximo 50%, día con más: martes
+- [Banco Consorcio](https://descuentosbancos.cl/banco-consorcio/): 7 descuentos, 7 de 40% o más, máximo 50%, día con más: lunes
 
 ## Páginas
 
 - [Todos los descuentos, con mapa](https://descuentosbancos.cl/)
 - [¿Qué banco tiene más descuentos en restaurantes?](https://descuentosbancos.cl/comparar-bancos/)
+- [Restaurantes con descuento, uno por uno](https://descuentosbancos.cl/restaurantes/)
 - [Cómo funciona y fuentes](https://descuentosbancos.cl/como-funciona/)
 - [Descuentos en restaurantes los lunes](https://descuentosbancos.cl/lunes/)
 - [Descuentos en restaurantes los martes](https://descuentosbancos.cl/martes/)

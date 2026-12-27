@@ -14,6 +14,13 @@ const BANCOS = [
   // Rojo más oscuro que Santander para distinguirlos en chips y pines.
   { id: "scotiabank", nombre: "Scotiabank", color: "#B4122B", pin: "#9A0F25", url: "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutagourmet" },
   { id: "ripley", nombre: "Banco Ripley", color: "#5F2C82", pin: "#5F2C82", url: "https://www.bancoripley.cl/beneficios-y-promociones" },
+  { id: "estado", nombre: "BancoEstado", color: "#B87A00", pin: "#8A5A00", url: "https://www.bancoestado.cl/content/bancoestado-public/cl/es/home/home/todosuma---bancoestado-personas/un-mes-de-sabores---bancoestado-personas.html" },
+  { id: "security", nombre: "Banco Security", color: "#A0327D", pin: "#8A2A6B", url: "https://personas.bancosecurity.cl/beneficios/gourmet" },
+  { id: "cencosud", nombre: "Cencosud Scotiabank", color: "#00829B", pin: "#006D82", url: "https://www.tarjetacencosud.cl/publico/beneficios/landing/la-ruta-del-sabor" },
+  { id: "consorcio", nombre: "Banco Consorcio", color: "#2E86C1", pin: "#1F6A9C", url: "https://sitio.consorcio.cl/beneficios" },
+  // Tarjetas municipales: solo para quien vive en la comuna.
+  { id: "vecino-lascondes", nombre: "Tarjeta Vecino Las Condes", color: "#5B7F2B", pin: "#4E6E24", url: "https://www.lascondes.cl/beneficios/tarjeta-vecino/convenios-gastronomia/", vecino: true },
+  { id: "vecino-providencia", nombre: "Tarjeta Vecino Providencia", color: "#00796B", pin: "#00695C", url: "https://providencia.cl/provi/vive/tarjeta-vecino", vecino: true },
 ];
 
 // Base del mapa: Esri Canvas (gris neutro) en vez de OpenStreetMap crudo. El
@@ -206,7 +213,8 @@ const ico = k => `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${ICO[
 
 const state = {
   dia: diaSantiago(), q: "", bancos: new Set(BANCOS.map(b => b.nombre)),
-  data: [], vista: "lista", user: null,
+  data: [], todos: [], vista: "lista", user: null,
+  tarjetas: null,         // {bancoId: [claves]} de "Mis tarjetas"; null = sin usar
   comunas: new Set(),     // varias a la vez: Providencia + Las Condes
   min: 0,                 // % mínimo: 0, 30 o 40
   modo: "",               // "" | "presencial" | "delivery"
@@ -220,7 +228,7 @@ const state = {
 // ---------- Preferencias guardadas (localStorage) ----------
 // Solo comodidad de quien visita: si el navegador bloquea el almacenamiento
 // (modo privado, Safari estricto) el sitio funciona igual, sin recordar.
-const GUARDA = { bancos: "db.bancos", comunas: "db.comunas", favs: "db.favs" };
+const GUARDA = { bancos: "db.bancos", comunas: "db.comunas", favs: "db.favs", tarjetas: "db.tarjetas" };
 function leerGuardado(k) {
   try { return JSON.parse(localStorage.getItem(k) || "null"); } catch (e) { return null; }
 }
@@ -252,6 +260,78 @@ function tarjetaExclusiva(d) {
   const hay = PREMIUM.filter(k => new RegExp("\\b" + k + "\\b", "i").test(c));
   return hay.length ? "Solo " + hay.join("/") : "";
 }
+// ---------- Mis tarjetas ----------
+// Qué tarjetas de cada banco tiene la persona: [clave, nombre, qué cubre].
+// Una oferta sirve si UNA de sus tarjetas cumple todo lo que pide la condición
+// ("solo crédito Legend/Black", "solo Visa (crédito o débito)").
+const TARJETAS = {
+  falabella: [["d", "Débito", "debito"], ["c", "CMR", "credito"], ["e", "CMR Elite", "credito elite"]],
+  chile: [["d", "Débito", "debito visa"], ["v", "Crédito Visa", "credito visa"], ["m", "Crédito Mastercard", "credito mastercard"],
+          ["i", "Visa Infinite", "credito visa infinite"]],
+  bci: [["d", "Débito", "debito"], ["c", "Crédito", "credito"], ["p", "Platinum", "credito platinum"], ["s", "Signature", "credito signature"],
+        ["b", "Black", "credito black"], ["i", "Infinite", "credito infinite"]],
+  santander: [["d", "Débito", "debito"], ["c", "Crédito", "credito"], ["a", "American Express", "credito amex"],
+              ["w", "WorldMember Limited", "credito worldmember"]],
+  itau: [["d", "Débito", "debito"], ["c", "Crédito", "credito"], ["u", "Blue", "credito blue"], ["b", "Black", "credito black"],
+         ["l", "Legend", "credito legend"]],
+  bice: [["d", "Débito", "debito"], ["c", "Crédito", "credito"], ["s", "Signature", "credito visa signature"],
+         ["i", "Infinite", "credito visa infinite"], ["l", "Limitless", "credito visa limitless"], ["j", "Banca Joven", "joven"]],
+  scotiabank: [["d", "Débito", "debito"], ["c", "Crédito", "credito"], ["s", "Visa Signature", "credito visa signature"],
+               ["i", "Visa Infinite", "credito visa infinite"]],
+  ripley: [["d", "Débito", "debito"], ["c", "Crédito", "credito"], ["b", "Mastercard Black", "credito mastercard black"], ["g", "Soy cliente Gold", "gold"]],
+  estado: [["d", "CuentaRUT o débito", "debito"], ["v", "Crédito Visa", "credito visa"], ["m", "Crédito Mastercard", "credito mastercard"]],
+  security: [["d", "Débito", "debito"], ["c", "One", "credito mastercard"], ["b", "One Black", "credito mastercard black"], ["j", "Banca Joven", "joven"]],
+  cencosud: [["c", "Mastercard", "credito mastercard"], ["b", "Mastercard Black", "credito mastercard black"]],
+  consorcio: [["d", "Débito", "debito"], ["c", "Crédito", "credito"]],
+  "vecino-lascondes": [["t", "La tengo", ""]],
+  "vecino-providencia": [["t", "La tengo", ""]],
+};
+const NIVELES = ["infinite", "signature", "black", "platinum", "legend", "limitless", "elite", "amex", "worldmember", "blue", "joven"];
+// Lo que pide la condición: grupos de alternativas que deben cumplirse todos.
+function pide(d) {
+  const c = norm(d.condicion || "").replace(/\d+% clientes gold/, "");
+  if (/solo vecinos/.test(c)) return [];
+  const niveles = NIVELES.filter(k => new RegExp("\\b" + k + "\\b").test(c));
+  if (niveles.length) return [niveles];
+  const g = [];
+  if (/\bvisa\b/.test(c)) g.push(["visa"]);
+  else if (/mastercard/.test(c)) g.push(["mastercard"]);
+  if (/solo credito/.test(c)) g.push(["credito"]);
+  return g;
+}
+// La oferta con el % que le toca a esas tarjetas, o null si no le sirve.
+function conMisTarjetas(d, claves) {
+  const banco = BANCOS.find(b => b.nombre === d.banco);
+  const mias = (TARJETAS[banco?.id] || []).filter(t => claves.includes(t[0])).map(t => t[2].split(" "));
+  const grupos = pide(d);
+  if (!mias.some(t => t[0] !== "gold" && grupos.every(g => g.some(x => t.includes(x))))) return null;
+  const c = norm(d.condicion || "");
+  let m = c.match(/(\d+)% clientes gold/);
+  if (m && mias.some(t => t[0] === "gold")) return { ...d, pct: Math.max(d.pct, +m[1]) };
+  m = c.match(/(\d+)% debito/);  // "40% CMR · 30% débito"
+  if (m && mias.every(t => t[0] === "debito")) return { ...d, pct: +m[1] };
+  return d;
+}
+// state.data es lo que usa toda la página: con las tarjetas puestas ya viene
+// filtrado, así listas, mapa, conteos y "también con" dicen lo mismo. De los
+// bancos sin tarjeta marcada no se sabe nada: esos no se tocan.
+function aplicarTarjetas() {
+  const t = state.tarjetas;
+  state.data = !t ? state.todos : state.todos.map(d => {
+    const claves = t[BANCOS.find(b => b.nombre === d.banco)?.id];
+    return claves ? conMisTarjetas(d, claves) : d;
+  }).filter(Boolean);
+}
+function leerTarjetas() {
+  const g = leerGuardado(GUARDA.tarjetas);
+  const t = {};
+  for (const [id, claves] of Array.isArray(g) ? g : []) {
+    const ok = (TARJETAS[id] || []).map(x => x[0]).filter(k => (claves || []).includes(k));
+    if (ok.length) t[id] = ok;
+  }
+  return Object.keys(t).length ? t : null;
+}
+
 // Restricción horaria que el repo de datos agrega a la condición ("de 13:00
 // a 23:00", "desde las 19:00", "hasta 16:00"): quien llega a almorzar a un
 // descuento que parte a las 19:00 se queda sin él.
@@ -419,13 +499,18 @@ function leerURL() {
   if (p.get("fav") === "1" && state.favs.size) state.soloFavs = true;
   // Lo guardado en el navegador aplica solo si el link no trae ese filtro:
   // un link compartido muestra lo que se quiso compartir.
-  if (!elegidos.length) {
-    const ids = leerGuardado(GUARDA.bancos);
-    const guard = BANCOS.filter(b => (ids || []).includes(b.id)).map(b => b.nombre);
+  const mios = leerGuardado(GUARDA.bancos);
+  const guard = BANCOS.filter(b => (mios || []).includes(b.id)).map(b => b.nombre);
+  // Al recargar, la URL ya trae los bancos guardados (escribirURL): sigue
+  // siendo la visita de la persona, no un link compartido.
+  if (!elegidos.length || (guard.length === elegidos.length && guard.every(b => elegidos.includes(b)))) {
     if (guard.length && guard.length < BANCOS.length) {
       state.bancos = new Set(guard);
       state.bancosGuardados = true;
     }
+    // Las tarjetas también son de quien visita: un link compartido no las usa.
+    state.tarjetas = leerTarjetas();
+    aplicarTarjetas();
   }
   if (!cParam) state.comunas = new Set(leerGuardado(GUARDA.comunas) || []);
 }
@@ -712,7 +797,12 @@ function pintar() {
   // "Mostrando tus bancos guardados": la selección vino del navegador, se
   // dice (si no, alguien cree que el sitio tiene solo esos bancos).
   const avisoB = document.getElementById("bancos-aviso");
-  avisoB.hidden = !(state.bancosGuardados && state.bancos.size < BANCOS.length);
+  avisoB.hidden = !(state.tarjetas || (state.bancosGuardados && state.bancos.size < BANCOS.length));
+  document.getElementById("bancos-aviso-txt").textContent = state.tarjetas
+    ? "Mostrando solo lo que sirve con tus tarjetas" : "Mostrando tus bancos guardados";
+  const bt = document.getElementById("mis-tarjetas");
+  bt.classList.toggle("activo", !!state.tarjetas);
+  pintarFavoritos();
 
   // Chips de banco, con cuántas ofertas tendría cada uno con los demás filtros.
   const chips = document.getElementById("chips");
@@ -843,6 +933,7 @@ function pintar() {
     if (limpiar) limpiar.onclick = () => {
       state.q = ""; state.comunas.clear(); state.min = 0; state.modo = "";
       state.tipo = ""; state.soloFavs = false;
+      state.tarjetas = null; guardar(GUARDA.tarjetas, null); aplicarTarjetas();
       state.bancos = new Set(BANCOS.map(b => b.nombre));
       guardarBancos(); guardarComunas(); state.bancosGuardados = false;
       document.getElementById("buscar").value = "";
@@ -1183,9 +1274,46 @@ function card(d, bco) {
     ${locs.length && variaPorLocal(d, state.dia)
       ? `<div class="locales"><b>${soloEn()}</b> ${locs.map(nombreLocal).join(" · ")}</div>`
       : ""}
+    ${d.r ? `<a class="ver-local" href="restaurantes/${esc(d.r)}/">Todos sus días y bancos</a>` : ""}
     <button class="enviar" type="button" data-banco="${esc(bco.id)}" data-comercio="${esc(d.comercio)}"
       title="Compartir por WhatsApp" aria-label="Compartir ${esc(d.comercio)} por WhatsApp">${ico("enviar")}</button>
   </article>`;
+}
+
+// ---------- Mis favoritos: qué día conviene ir ----------
+// Un favorito es un RESTAURANTE: se junta lo de todos los bancos (con las
+// tarjetas de la persona, si las puso) y se muestra la semana entera.
+function semanaDe(clave) {
+  const hoy = hoyISOSantiago();
+  const ds = state.data.filter(d => claveLocal(d.comercio) === clave && (!d.vigencia || d.vigencia >= hoy) &&
+    state.bancos.has(d.banco) && d.dias_confirmados !== false);
+  return DIAS.map((_, i) => ds.filter(d => d.dias.includes(i + 1)).sort((a, b) => b.pct - a.pct)[0] || null);
+}
+function pintarFavoritos() {
+  const sec = document.getElementById("favs-sec");
+  sec.hidden = !state.soloFavs || state.vista === "mapa";
+  if (sec.hidden) return;
+  const claves = [...new Map([...state.favs].map(k => {
+    const n = k.split("|").slice(1).join("|");
+    return [claveLocal(n), n];
+  }))];
+  document.getElementById("favs-lista").innerHTML = claves.map(([clave, nombre]) => {
+    const sem = semanaDe(clave);
+    const max = Math.max(0, ...sem.map(d => d ? d.pct : 0));
+    const mejores = sem.map((d, i) => d && d.pct === max ? i : -1).filter(i => i >= 0);
+    const d0 = sem[mejores[0]];
+    const con = [...new Set(mejores.map(i => sem[i].banco))].join(" o ");
+    const r = state.data.find(d => claveLocal(d.comercio) === clave && d.r)?.r;
+    const cuando = mejores.length === 7 ? "Cualquier día"
+      : mejores.map(i => DIA_LARGO[i]).join(", ").replace(/, ([^,]*)$/, " o $1");
+    return `<article class="fav-sem">
+      <h3>${r ? `<a href="restaurantes/${esc(r)}/">${esc(nombre)}</a>` : esc(nombre)}</h3>
+      <p>${d0 ? `<b>${esc(cuando[0].toUpperCase() + cuando.slice(1))}</b>: ${max}% con ${esc(con)}`
+        : "Sin descuento vigente con tus bancos por ahora."}</p>
+      ${d0 ? `<ol>${sem.map((d, i) => `<li class="${d ? (d.pct === max ? "mejor" : "") : "nada"}${i + 1 === state.dia ? " sel" : ""}"
+        title="${DIA_LARGO[i]}${d ? `: ${d.pct}% con ${esc(d.banco)}` : ": sin descuento"}"><span>${DIAS[i]}</span><b>${d ? d.pct + "%" : "—"}</b></li>`).join("")}</ol>` : ""}
+    </article>`;
+  }).join("");
 }
 
 // Badges de letra chica: lo que cambia lo que la persona recibe, a la vista.
@@ -1251,7 +1379,8 @@ async function init() {
         f.classList.add("listo");
         evento("suscripcion-" + (f.dataset.origen || "web"));
         msg.innerHTML = `<b>¡Listo, ${esc(nombre)}!</b> En un rato te llega la bienvenida y desde ` +
-          `mañana el resumen a las 10:05. Si cae en Promociones, muévelo a Principal.`;
+          `mañana el resumen a las 10:05. Si cae en Promociones, muévelo a Principal. ` +
+          `<a href="mi-correo/">Elige tus bancos y comunas</a>.`;
       } catch (err) {
         msg.innerHTML = `No pudimos enviarlo. <a href="${FORM_URL}" target="_blank" rel="noopener">Suscríbete acá</a>.`;
         msg.classList.add("error");
@@ -1367,15 +1496,42 @@ async function init() {
   document.getElementById("bancos-todos").onclick = () => {
     state.bancos = new Set(BANCOS.map(b => b.nombre));
     state.bancosGuardados = false;
+    state.tarjetas = null; guardar(GUARDA.tarjetas, null); aplicarTarjetas();
     guardarBancos(); render();
   };
+  // Mis tarjetas: una fila de casillas por banco. Guardar deja a la vista solo
+  // los bancos marcados y lo que sirve con esas tarjetas.
+  const dlg = document.getElementById("dlg-tarjetas");
+  const abrir = () => {
+    const t = state.tarjetas || leerTarjetas() || {};
+    document.getElementById("tarjetas-lista").innerHTML = BANCOS.map(b =>
+      `<fieldset style="--chipcolor:${b.color}"><legend>${esc(b.nombre)}</legend>${TARJETAS[b.id].map(([k, n]) =>
+        `<label><input type="checkbox" name="${b.id}" value="${k}"${(t[b.id] || []).includes(k) ? " checked" : ""}>${esc(n)}</label>`).join("")}</fieldset>`).join("");
+    dlg.showModal();
+  };
+  document.getElementById("mis-tarjetas").onclick = abrir;
+  document.getElementById("bancos-cambiar").onclick = abrir;
+  document.getElementById("tarjetas-cerrar").onclick = () => dlg.close();
+  dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+  document.getElementById("tarjetas-form").addEventListener("submit", () => {
+    const t = {};
+    for (const i of dlg.querySelectorAll("input:checked")) (t[i.name] ||= []).push(i.value);
+    const ids = Object.keys(t);
+    state.tarjetas = ids.length ? t : null;
+    guardar(GUARDA.tarjetas, Object.entries(t));
+    state.bancos = new Set(BANCOS.filter(b => !ids.length || t[b.id]).map(b => b.nombre));
+    state.bancosGuardados = state.bancos.size < BANCOS.length;
+    guardarBancos(); aplicarTarjetas();
+    if (ids.length) evento("mis-tarjetas");
+    render();
+  });
   document.getElementById("ver-lista").onclick = () => { state.vista = "lista"; render(); };
   document.getElementById("ver-mapa").onclick = () => { state.vista = "mapa"; render(); };
   document.getElementById("btn-ubicacion").onclick = ubicar;
   try {
     const r = await fetch("data.json", { cache: "no-cache" });
     const j = await r.json();
-    state.data = j.descuentos || [];
+    state.todos = state.data = j.descuentos || [];
     const gen = new Date(j.generado);
     const fecha = gen.toLocaleDateString("es-CL", { day: "numeric", month: "long" });
     document.getElementById("generado").textContent = "Datos actualizados el " + fecha;

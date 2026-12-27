@@ -1298,3 +1298,42 @@ body {
    se desvanecen donde estaban, bajo la barra pegajosa (z-index 500). */
 .fantasmas { position: fixed; inset: 0; z-index: 2; overflow: hidden; pointer-events: none; }
 .fantasmas > * { position: absolute; margin: 0; box-sizing: border-box; transition: none; }
+
+/* ---------- Mis tarjetas ---------- */
+.rapido-tarjetas { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 13px; border-radius: 999px; font: inherit;
+  font-size: 13px; font-weight: 700; color: var(--text); background: var(--surface); border: 1px solid var(--text); cursor: pointer; white-space: nowrap; flex-shrink: 0; }
+.rapido-tarjetas .ico { width: 16px; height: 16px; }
+.rapido-tarjetas.activo { background: var(--oferta); color: var(--en-oferta); border-color: transparent; }
+.dlg { width: min(680px, calc(100vw - 24px)); max-height: min(86dvh, 820px); padding: 0; border: 0; border-radius: var(--r-lg);
+  background: var(--surface); color: var(--text); box-shadow: var(--sombra-3); }
+.dlg::backdrop { background: rgba(10, 12, 10, .55); }
+.dlg form { padding: 24px 24px 0; }
+.dlg h2 { margin: 0 0 6px; font-size: 26px; font-weight: 800; font-stretch: 85%; }
+.dlg p { margin: 0 0 16px; color: var(--text-2); line-height: 1.5; }
+.dlg fieldset { border: 0; border-top: 1px solid var(--border); margin: 0; padding: 12px 0 14px; display: flex; flex-wrap: wrap; gap: 6px; min-width: 0; }
+.dlg legend { float: left; width: 100%; padding: 0; margin-bottom: 8px; font-weight: 750; font-size: 15px; }
+.dlg legend::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--chipcolor); margin-right: 8px; }
+.dlg label { display: inline-flex; align-items: center; gap: 7px; min-height: 40px; padding: 0 12px; border: 1px solid var(--border-fuerte);
+  border-radius: 999px; font-size: 14px; font-weight: 600; cursor: pointer; }
+.dlg label:has(:checked) { background: var(--oferta); color: var(--en-oferta); border-color: transparent; }
+.dlg label:has(:focus-visible) { outline: 2px solid var(--acento); outline-offset: 2px; }
+.dlg input { accent-color: #121412; }
+.dlg-pie { position: sticky; bottom: 0; display: flex; justify-content: flex-end; gap: 10px; margin: 0 -24px; padding: 14px 24px;
+  background: var(--surface); border-top: 1px solid var(--border); }
+.dlg-pie button { cursor: pointer; font-family: inherit; white-space: nowrap; }
+.dlg-pie .btn-cta { border: 0; }
+
+/* ---------- Favoritos: la semana ---------- */
+.favs-lista { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 12px; margin-bottom: 34px; }
+.fav-sem { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-md); padding: 16px; min-width: 0; }
+.fav-sem h3 { margin: 0; font-size: 18px; font-weight: 750; }
+.fav-sem h3 a { color: inherit; }
+.fav-sem p { margin: 4px 0 12px; color: var(--text-2); font-size: 14.5px; }
+.fav-sem ol { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; list-style: none; margin: 0; padding: 0; text-align: center; }
+.fav-sem li { padding: 6px 0; border-radius: var(--r-sm); background: var(--surface-2); font-size: 11.5px; min-width: 0; }
+.fav-sem li b { display: block; font-size: 14px; font-variant-numeric: tabular-nums; }
+.fav-sem li.mejor { background: var(--oferta); color: var(--en-oferta); }
+.fav-sem li.nada { color: var(--muted); }
+.fav-sem li.sel { box-shadow: inset 0 0 0 1.5px var(--text); }
+.ver-local { display: inline-block; margin-top: 8px; padding: 3px 40px 3px 0; font-size: 12.5px; color: var(--muted); }
+.ver-local:hover { color: var(--text); }

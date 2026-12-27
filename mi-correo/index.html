@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elige los bancos y comunas de tu correo diario | DescuentosBancos</title>
+<meta name="description" content="Recibe cada mañana solo los descuentos de tus bancos y de las comunas donde te mueves.">
+<link rel="canonical" href="https://descuentosbancos.cl/mi-correo/">
+<meta property="og:title" content="Elige los bancos y comunas de tu correo diario | DescuentosBancos">
+<meta property="og:description" content="Recibe cada mañana solo los descuentos de tus bancos y de las comunas donde te mueves.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://descuentosbancos.cl/mi-correo/">
+<meta property="og:site_name" content="DescuentosBancos">
+<meta property="og:locale" content="es_CL">
+<meta property="og:image" content="https://descuentosbancos.cl/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="msvalidate.01" content="0BF58EA15967E246C3C49D36243C1DC7">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://descuentosbancos.cl/"}, {"@type": "ListItem", "position": 2, "name": "Mi correo", "item": "https://descuentosbancos.cl/mi-correo/"}]}]}</script>
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&display=swap">
+<link rel="stylesheet" href="../app.css">
+<style>
+  .hero { padding-bottom: 8px; }
+  .migas { font-size: 13.5px; color: var(--muted); margin: 0 0 14px; }
+  .migas ol { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 0; }
+  .migas li + li::before { content: "›"; margin-right: 6px; }
+  .migas a { color: inherit; }
+  .dias-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; padding: 0; list-style: none; }
+  .dias-nav a { display: inline-flex; gap: 6px; align-items: baseline; padding: 7px 13px; border-radius: 999px;
+                border: 1px solid var(--border-fuerte); color: var(--text); text-decoration: none; font-weight: 600; font-size: 14px; }
+  .dias-nav a:hover, .dias-nav a[aria-current] { border-color: var(--text); }
+  .dias-nav a[aria-current] { background: var(--oferta); color: var(--en-oferta); border-color: var(--oferta); }
+  .dias-nav .n { color: var(--muted); font-weight: 500; font-size: 12.5px; }
+  .dias-nav a[aria-current] .n { color: inherit; }
+  .mapa-link { display: inline-block; margin-top: 14px; font-weight: 700; color: var(--text); }
+  .cardo .vig { font-size: 12.5px; color: var(--muted); margin-top: 6px; }
+  .otros { margin-top: 48px; }
+  .otros ul { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; margin: 12px 0 0; }
+  .otros a { color: var(--text-2); font-weight: 700; }
+  .resumen { max-width: 760px; font-size: 17px; line-height: 1.55; margin: 8px 0 28px; }
+</style>
+<!-- Visitas sin cookies (GoatCounter): de dónde llega la gente. -->
+<script data-goatcounter="https://descuentosbancos.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="marca" href="../" aria-label="DescuentosBancos, inicio">
+      <span class="marca-logo" aria-hidden="true">%</span>
+      <span>Descuentos<b>Bancos</b></span>
+    </a>
+    <div class="top-acciones">
+      <a class="top-link" href="../#suscribir">Correo diario gratis</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <nav class="migas" aria-label="Estás en">
+      <ol><li><a href="../">Inicio</a></li><li><span aria-current="page">Mi correo</span></li></ol>
+    </nav>
+    
+    <p class="hero-kicker">Correo diario</p>
+    <h1>Tu correo, solo con <mark>lo que te sirve</mark></h1>
+    <p class="hero-sub">Marca tus bancos y las comunas donde comes. Te dejamos un correo listo: lo envías desde la
+      misma dirección donde recibes los descuentos y desde el día siguiente llegan solo esos.</p>
+  </div>
+</section>
+
+<main class="wrap">
+  
+  <style>
+    .pref fieldset { border: 0; padding: 0; margin: 0 0 30px; }
+    .pref legend { font-weight: 800; font-size: 20px; padding: 0; margin-bottom: 4px; }
+    .pref .ayuda { color: var(--muted); margin: 0 0 12px; font-size: 14.5px; }
+    .pref .ops { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pref label { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; cursor: pointer;
+                  border: 1px solid var(--border-fuerte); border-radius: 999px; font-weight: 600; font-size: 15px; }
+    .pref label:has(input:checked) { border-color: var(--text); background: var(--oferta); color: var(--en-oferta); }
+    .pref label:has(input:focus-visible) { outline: 2px solid var(--text); outline-offset: 2px; }
+    .pref input { accent-color: var(--text); width: 17px; height: 17px; }
+    .pref .btn-cta { border: 0; cursor: pointer; }
+    .pref textarea { width: 100%; max-width: 560px; min-height: 110px; margin-top: 12px; padding: 12px; font: inherit;
+                     color: var(--text); background: transparent; border: 1px solid var(--border-fuerte); border-radius: 10px; }
+    #manual { margin-top: 22px; }
+    #manual summary { cursor: pointer; font-weight: 700; min-height: 44px; }
+  </style>
+  <form class="pref" id="pref" data-u="lc.socnab.sotneucsed" data-d="moc.liamg">
+    <fieldset>
+      <legend>Mis bancos</legend>
+      <p class="ayuda">Si no marcas ninguno, llegan todos.</p>
+      <div class="ops"><label><input type="checkbox" name="banco" value="CMR Falabella" data-id="falabella">CMR Falabella</label><label><input type="checkbox" name="banco" value="Banco de Chile" data-id="chile">Banco de Chile</label><label><input type="checkbox" name="banco" value="BCI" data-id="bci">BCI</label><label><input type="checkbox" name="banco" value="Santander" data-id="santander">Santander</label><label><input type="checkbox" name="banco" value="Itaú" data-id="itau">Itaú</label><label><input type="checkbox" name="banco" value="BICE" data-id="bice">BICE</label><label><input type="checkbox" name="banco" value="Scotiabank" data-id="scotiabank">Scotiabank</label><label><input type="checkbox" name="banco" value="Banco Ripley" data-id="ripley">Banco Ripley</label><label><input type="checkbox" name="banco" value="BancoEstado" data-id="estado">BancoEstado</label><label><input type="checkbox" name="banco" value="Banco Security" data-id="security">Banco Security</label><label><input type="checkbox" name="banco" value="Cencosud Scotiabank" data-id="cencosud">Cencosud Scotiabank</label><label><input type="checkbox" name="banco" value="Banco Consorcio" data-id="consorcio">Banco Consorcio</label></div>
+    </fieldset>
+    <fieldset>
+      <legend>Tarjeta de mi municipio</legend>
+      <p class="ayuda">Solo si vives ahí y la tienes. Marca también tus bancos: si no, llega solo la municipal.</p>
+      <div class="ops"><label><input type="checkbox" name="banco" value="Tarjeta Vecino Las Condes" data-id="vecino-lascondes">Tarjeta Vecino Las Condes</label><label><input type="checkbox" name="banco" value="Tarjeta Vecino Providencia" data-id="vecino-providencia">Tarjeta Vecino Providencia</label></div>
+    </fieldset>
+    <fieldset>
+      <legend>Mis comunas</legend>
+      <p class="ayuda">Si no marcas ninguna, llegan todas. Las cadenas y el delivery, que no tienen una comuna, llegan igual.</p>
+      <div class="ops"><label><input type="checkbox" name="comuna" value="Buin">Buin</label><label><input type="checkbox" name="comuna" value="Cerrillos">Cerrillos</label><label><input type="checkbox" name="comuna" value="Cerro Navia">Cerro Navia</label><label><input type="checkbox" name="comuna" value="Colina">Colina</label><label><input type="checkbox" name="comuna" value="Conchalí">Conchalí</label><label><input type="checkbox" name="comuna" value="El Bosque">El Bosque</label><label><input type="checkbox" name="comuna" value="Estación Central">Estación Central</label><label><input type="checkbox" name="comuna" value="Huechuraba">Huechuraba</label><label><input type="checkbox" name="comuna" value="Independencia">Independencia</label><label><input type="checkbox" name="comuna" value="La Cisterna">La Cisterna</label><label><input type="checkbox" name="comuna" value="La Florida">La Florida</label><label><input type="checkbox" name="comuna" value="La Granja">La Granja</label><label><input type="checkbox" name="comuna" value="La Pintana">La Pintana</label><label><input type="checkbox" name="comuna" value="La Reina">La Reina</label><label><input type="checkbox" name="comuna" value="Las Condes">Las Condes</label><label><input type="checkbox" name="comuna" value="Lo Barnechea">Lo Barnechea</label><label><input type="checkbox" name="comuna" value="Lo Espejo">Lo Espejo</label><label><input type="checkbox" name="comuna" value="Lo Prado">Lo Prado</label><label><input type="checkbox" name="comuna" value="Macul">Macul</label><label><input type="checkbox" name="comuna" value="Maipú">Maipú</label><label><input type="checkbox" name="comuna" value="Ñuñoa">Ñuñoa</label><label><input type="checkbox" name="comuna" value="Pedro Aguirre Cerda">Pedro Aguirre Cerda</label><label><input type="checkbox" name="comuna" value="Peñalolén">Peñalolén</label><label><input type="checkbox" name="comuna" value="Providencia">Providencia</label><label><input type="checkbox" name="comuna" value="Pudahuel">Pudahuel</label><label><input type="checkbox" name="comuna" value="Puente Alto">Puente Alto</label><label><input type="checkbox" name="comuna" value="Quilicura">Quilicura</label><label><input type="checkbox" name="comuna" value="Quinta Normal">Quinta Normal</label><label><input type="checkbox" name="comuna" value="Recoleta">Recoleta</label><label><input type="checkbox" name="comuna" value="Renca">Renca</label><label><input type="checkbox" name="comuna" value="San Bernardo">San Bernardo</label><label><input type="checkbox" name="comuna" value="San Joaquín">San Joaquín</label><label><input type="checkbox" name="comuna" value="San Miguel">San Miguel</label><label><input type="checkbox" name="comuna" value="San Ramón">San Ramón</label><label><input type="checkbox" name="comuna" value="Vitacura">Vitacura</label></div>
+    </fieldset>
+    <button class="btn-cta" type="submit">Preparar mi correo</button>
+    <details id="manual">
+      <summary>¿No se abrió tu correo?</summary>
+      <p>Escribe a <b id="para"></b> con el asunto <b>BANCOS</b> y pega esto:</p>
+      <textarea id="texto" readonly aria-label="Texto del correo"></textarea>
+    </details>
+    <noscript><p>Esta página necesita JavaScript. También puedes responder cualquier correo nuestro con el asunto BANCOS y los nombres de tus bancos.</p></noscript>
+  </form>
+  <script>
+  (() => {
+    const f = document.getElementById("pref"), rev = s => [...s].reverse().join("");
+    const para = rev(f.dataset.u) + "@" + rev(f.dataset.d);
+    document.getElementById("para").textContent = para;
+    const leer = k => { try { return JSON.parse(localStorage.getItem(k) || "[]") || []; } catch (e) { return []; } };
+    // Parte con lo que la persona ya guardó en el sitio.
+    const bs = leer("db.bancos"), cs = leer("db.comunas");
+    for (const i of f.elements.banco) i.checked = bs.includes(i.dataset.id);
+    for (const i of f.elements.comuna) i.checked = cs.includes(i.value);
+    const marcados = n => [...f.elements[n]].filter(i => i.checked).map(i => i.value);
+    const texto = () => `Bancos: ${marcados("banco").join(", ") || "TODOS"}\nComunas: ${marcados("comuna").join(", ") || "todas"}\n`;
+    const poner = () => { document.getElementById("texto").value = texto(); };
+    f.addEventListener("change", poner); poner();
+    f.addEventListener("submit", e => {
+      e.preventDefault();
+      try { window.goatcounter?.count?.({ path: "mi-correo", title: "mi-correo", event: true }); } catch (x) {}
+      document.getElementById("manual").open = true;
+      location.href = `mailto:${para}?subject=BANCOS&body=${encodeURIComponent(texto())}`;
+    });
+  })();
+  </script>
+
+  <section class="suscribir">
+    <div>
+      <h2>Los de hoy, cada mañana en tu correo</h2>
+      <p>Cada mañana (~10:05) te llega <b>gratis</b> el resumen del día, de todos los bancos o <a href="../mi-correo/">solo de los tuyos</a>.</p>
+    </div>
+    <a class="btn-cta" href="../#suscribir">Suscribirme al correo diario</a>
+  </section>
+
+  <nav class="otros" aria-label="Más descuentos">
+    
+    <h2 class="sec-tit">Descuentos por día</h2>
+    <ul><li><a href="../lunes/">Lunes</a></li><li><a href="../martes/">Martes</a></li><li><a href="../miercoles/">Miércoles</a></li><li><a href="../jueves/">Jueves</a></li><li><a href="../viernes/">Viernes</a></li><li><a href="../sabado/">Sábado</a></li><li><a href="../domingo/">Domingo</a></li></ul>
+    <h2 class="sec-tit">Por banco</h2>
+    <ul><li><a href="../cmr-falabella/">CMR Falabella</a></li><li><a href="../banco-de-chile/">Banco de Chile</a></li><li><a href="../bci/">BCI</a></li><li><a href="../santander/">Santander</a></li><li><a href="../itau/">Itaú</a></li><li><a href="../bice/">BICE</a></li><li><a href="../scotiabank/">Scotiabank</a></li><li><a href="../banco-ripley/">Banco Ripley</a></li><li><a href="../banco-estado/">BancoEstado</a></li><li><a href="../banco-security/">Banco Security</a></li><li><a href="../cencosud-scotiabank/">Cencosud Scotiabank</a></li><li><a href="../banco-consorcio/">Banco Consorcio</a></li><li><a href="../tarjeta-vecino-las-condes/">Tarjeta Vecino Las Condes</a></li><li><a href="../tarjeta-vecino-providencia/">Tarjeta Vecino Providencia</a></li>
+      <li><a href="../comparar-bancos/">¿Qué banco tiene más?</a></li></ul>
+    <h2 class="sec-tit">Por comuna</h2>
+    <ul><li><a href="../vitacura/">Vitacura</a></li><li><a href="../las-condes/">Las Condes</a></li><li><a href="../providencia/">Providencia</a></li><li><a href="../lo-barnechea/">Lo Barnechea</a></li><li><a href="../santiago/">Santiago</a></li><li><a href="../nunoa/">Ñuñoa</a></li><li><a href="../la-reina/">La Reina</a></li><li><a href="../la-florida/">La Florida</a></li><li><a href="../penalolen/">Peñalolén</a></li><li><a href="../colina/">Colina</a></li><li><a href="../maipu/">Maipú</a></li><li><a href="../huechuraba/">Huechuraba</a></li><li><a href="../puente-alto/">Puente Alto</a></li><li><a href="../san-miguel/">San Miguel</a></li><li><a href="../independencia/">Independencia</a></li><li><a href="../cerrillos/">Cerrillos</a></li><li><a href="../san-bernardo/">San Bernardo</a></li><li><a href="../estacion-central/">Estación Central</a></li><li><a href="../recoleta/">Recoleta</a></li><li><a href="../quilicura/">Quilicura</a></li>
+      <li><a href="../">Todos, con mapa →</a></li></ul>
+    <h2 class="sec-tit">Por restaurante</h2>
+    <ul><li><a href="../restaurantes/">De la A a la Z →</a></li></ul>
+  </nav>
+</main>
+
+<footer class="pie">
+  <div class="wrap">
+    Datos tomados de los sitios oficiales de los bancos, actualizados al 27 de diciembre ·
+    <a href="../como-funciona/">Cómo funciona</a> ·
+    Todos los días en Instagram: <a href="https://www.instagram.com/descuentos.bancos.cl/" target="_blank" rel="noopener">@descuentos.bancos.cl</a> ·
+    El % es el máximo y puede variar según tarjeta o local: verifica las condiciones en tu banco.
+    Sitio independiente, sin afiliación con los bancos mencionados.
+  </div>
+</footer>
+</body>
+</html>
