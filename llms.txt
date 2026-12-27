@@ -1,19 +1,19 @@
 # DescuentosBancos
 
-> Sitio independiente y gratuito que reúne los descuentos en restaurantes, cafés y delivery que publican los bancos y tarjetas de Chile para Santiago, por día, banco y comuna. Los datos se leen de los sitios oficiales de cada banco. Actualizado al 21 de diciembre: 740 descuentos vigentes.
+> Sitio independiente y gratuito que reúne los descuentos en restaurantes, cafés y delivery que publican los bancos y tarjetas de Chile para Santiago, por día, banco y comuna. Los datos se leen de los sitios oficiales de cada banco. Actualizado al 27 de diciembre: 749 descuentos vigentes.
 
 Sin afiliación con los bancos. El porcentaje es el máximo y puede variar según tarjeta o local.
 
 ## Resumen por banco (diciembre 2026)
 
 - [CMR Falabella](https://descuentosbancos.cl/cmr-falabella/): 92 descuentos, 89 de 40% o más, máximo 40%, día con más: miércoles
-- [BCI](https://descuentosbancos.cl/bci/): 132 descuentos, 73 de 40% o más, máximo 50%, día con más: miércoles
+- [BCI](https://descuentosbancos.cl/bci/): 133 descuentos, 74 de 40% o más, máximo 50%, día con más: miércoles
 - [Scotiabank](https://descuentosbancos.cl/scotiabank/): 87 descuentos, 68 de 40% o más, máximo 50%, día con más: miércoles
-- [Banco de Chile](https://descuentosbancos.cl/banco-de-chile/): 203 descuentos, 58 de 40% o más, máximo 50%, día con más: martes
+- [Banco de Chile](https://descuentosbancos.cl/banco-de-chile/): 212 descuentos, 58 de 40% o más, máximo 50%, día con más: martes
 - [Santander](https://descuentosbancos.cl/santander/): 70 descuentos, 56 de 40% o más, máximo 50%, día con más: miércoles
 - [Banco Ripley](https://descuentosbancos.cl/banco-ripley/): 64 descuentos, 51 de 40% o más, máximo 50%, día con más: jueves
 - [BICE](https://descuentosbancos.cl/bice/): 51 descuentos, 44 de 40% o más, máximo 50%, día con más: martes
-- [Itaú](https://descuentosbancos.cl/itau/): 41 descuentos, 35 de 40% o más, máximo 40%, día con más: miércoles
+- [Itaú](https://descuentosbancos.cl/itau/): 40 descuentos, 35 de 40% o más, máximo 40%, día con más: miércoles
 
 ## Páginas
 
