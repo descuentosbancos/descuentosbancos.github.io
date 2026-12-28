@@ -1,6 +1,6 @@
 # DescuentosBancos
 
-> Sitio independiente y gratuito que reúne los descuentos en restaurantes, cafés y delivery que publican los bancos y tarjetas de Chile para Santiago, por día, banco y comuna. Los datos se leen de los sitios oficiales de cada banco. Actualizado al 27 de diciembre: 905 descuentos vigentes.
+> Sitio independiente y gratuito que reúne los descuentos en restaurantes, cafés y delivery que publican los bancos y tarjetas de Chile para Santiago, por día, banco y comuna. Los datos se leen de los sitios oficiales de cada banco. Actualizado al 28 de diciembre: 898 descuentos vigentes.
 
 Sin afiliación con los bancos. El porcentaje es el máximo y puede variar según tarjeta o local.
 
@@ -10,10 +10,10 @@ Sin afiliación con los bancos. El porcentaje es el máximo y puede variar segú
 - [BCI](https://descuentosbancos.cl/bci/): 133 descuentos, 74 de 40% o más, máximo 50%, día con más: miércoles
 - [Scotiabank](https://descuentosbancos.cl/scotiabank/): 87 descuentos, 68 de 40% o más, máximo 50%, día con más: miércoles
 - [Banco de Chile](https://descuentosbancos.cl/banco-de-chile/): 212 descuentos, 58 de 40% o más, máximo 50%, día con más: martes
-- [Santander](https://descuentosbancos.cl/santander/): 70 descuentos, 56 de 40% o más, máximo 50%, día con más: miércoles
-- [Banco Ripley](https://descuentosbancos.cl/banco-ripley/): 64 descuentos, 51 de 40% o más, máximo 50%, día con más: jueves
+- [Santander](https://descuentosbancos.cl/santander/): 67 descuentos, 54 de 40% o más, máximo 50%, día con más: miércoles
+- [Banco Ripley](https://descuentosbancos.cl/banco-ripley/): 61 descuentos, 49 de 40% o más, máximo 50%, día con más: jueves
 - [BICE](https://descuentosbancos.cl/bice/): 51 descuentos, 44 de 40% o más, máximo 50%, día con más: martes
-- [Banco Security](https://descuentosbancos.cl/banco-security/): 45 descuentos, 40 de 40% o más, máximo 50%, día con más: martes
+- [Banco Security](https://descuentosbancos.cl/banco-security/): 44 descuentos, 40 de 40% o más, máximo 50%, día con más: martes
 - [Cencosud Scotiabank](https://descuentosbancos.cl/cencosud-scotiabank/): 42 descuentos, 38 de 40% o más, máximo 50%, día con más: martes
 - [Itaú](https://descuentosbancos.cl/itau/): 40 descuentos, 35 de 40% o más, máximo 40%, día con más: miércoles
 - [BancoEstado](https://descuentosbancos.cl/banco-estado/): 37 descuentos, 31 de 40% o más, máximo 50%, día con más: martes
