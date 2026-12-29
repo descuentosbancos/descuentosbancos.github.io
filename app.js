@@ -180,7 +180,7 @@ const ENTRY = { nombre: "entry.1934786758", correo: "entry.1216821569" };
 const DIAS = ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"];
 const DIA_LARGO = ["lunes", "martes", "miércoles", "jueves", "viernes",
                    "sábado", "domingo"];
-const EMOJI = { delivery: "🍕", restaurante: "🍽️", cafe: "☕", supermercado: "🛒" };
+const EMOJI = { delivery: "🛵", restaurante: "🍽️", cafe: "☕", supermercado: "🛒" };
 // Por banco se muestran hasta 5 filas de tarjetas (5 columnas en escritorio:
 // 25; en celular, una columna: 5) y el resto tras "Ver las N".
 const FILAS_POR_BANCO = 5;
