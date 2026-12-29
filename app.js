@@ -164,9 +164,13 @@ function sinFoto(img, quitar) {
     img.parentNode.classList.add("generica");
   } else quitar();
 }
-const logoChico = url => "https://wsrv.nl/?url=" + encodeURIComponent(url) +
+// Estos sitios le niegan la foto al proxy (Santander e Itaú responden 403;
+// BancoEstado, una página de bloqueo) pero al navegador sí se la dan: se piden
+// directo, sin gastar antes un intento que siempre falla (132 fotos, 29-dic).
+const SIN_PROXY = /^https:\/\/(banco\.santander\.cl|(www\.)?itaubeneficios\.cl|www\.bancoestado\.cl)\//;
+const logoChico = url => SIN_PROXY.test(url) ? url : "https://wsrv.nl/?url=" + encodeURIComponent(url) +
   "&w=200&h=200&fit=contain&cbg=ffffff&output=webp&q=80";
-const foto = url => "https://wsrv.nl/?url=" + encodeURIComponent(url) +
+const foto = url => SIN_PROXY.test(url) ? url : "https://wsrv.nl/?url=" + encodeURIComponent(url) +
   (esLogo(url) ? "&w=640&h=360&fit=contain&cbg=ffffff&output=webp&q=80"
                : "&w=640&h=360&fit=cover&a=attention&output=webp&q=72");
 const temaOscuro = () => matchMedia("(prefers-color-scheme: dark)").matches;
@@ -433,9 +437,19 @@ function norm(t) {
   return String(t).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 }
 
+// El buscador mira local, comuna (donde vale ESE día), tipo de comida y banco,
+// y cada palabra por su cuenta: "pizza ñuñoa" son las pizzas de Ñuñoa. Antes
+// buscaba la frase entera en el nombre o la comuna y eso daba cero.
+function coincide(d, palabras) {
+  if (!palabras.length) return true;
+  const texto = norm([d.comercio, (TIPOS[tipoDe(d)] || {}).nombre || "", d.banco,
+                      ...comunasDelDia(d, state.dia)].join(" | "));
+  return palabras.every(p => texto.includes(p));
+}
+
 function visibles(todosLosBancos = false, sinTipo = false) {
   const hoy = hoyISOSantiago();
-  const q = norm(state.q.trim());
+  const palabras = norm(state.q).split(/\s+/).filter(Boolean);
   return state.data.filter(d =>
     d.dias.includes(state.dia) &&
     (!d.vigencia || d.vigencia >= hoy) &&
@@ -447,10 +461,7 @@ function visibles(todosLosBancos = false, sinTipo = false) {
     (!state.modo || (state.modo === "delivery") === esDelivery(d)) &&
     (sinTipo || !state.tipo || tipoDe(d) === state.tipo) &&
     (!state.soloFavs || state.favs.has(claveFav(d))) &&
-    // El buscador también encuentra por comuna ("ñuñoa", "providencia"),
-    // con las comunas donde vale ESE día.
-    (!q || norm(d.comercio).includes(q) ||
-      comunasDelDia(d, state.dia).some(c => norm(c).includes(q)))
+    coincide(d, palabras)
   );
 }
 
