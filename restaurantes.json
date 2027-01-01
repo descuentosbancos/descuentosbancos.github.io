@@ -134,7 +134,7 @@
 "Vitacura"
 ],
 "nombre": "Antonella Bar",
-"ultimo": "20% con BCI",
+"ultimo": "40% con Banco Ripley",
 "visto": "2027-01-01"
 },
 "app-mcdonalds": {
@@ -420,7 +420,7 @@
 "Vitacura"
 ],
 "nombre": "Bistro Cascade",
-"ultimo": "40% con CMR Falabella",
+"ultimo": "50% con Banco Ripley",
 "visto": "2027-01-01"
 },
 "blackdrop-coffee": {
@@ -806,7 +806,7 @@
 ],
 "nombre": "Carmine",
 "ultimo": "50% con Banco Consorcio",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "carmine-casacostanera-rgs50": {
 "comunas": [
@@ -839,7 +839,7 @@
 ],
 "nombre": "Carnitas",
 "ultimo": "40% con Banco Ripley",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "casa-en-el-aire": {
 "comunas": [
@@ -1183,9 +1183,11 @@
 "visto": "2027-01-01"
 },
 "cosenza": {
-"comunas": [],
+"comunas": [
+"Vitacura"
+],
 "nombre": "Cosenza",
-"ultimo": "40% con CMR Falabella",
+"ultimo": "50% con Banco Consorcio",
 "visto": "2027-01-01"
 },
 "cosenza-rgs50": {
@@ -1560,9 +1562,11 @@
 "visto": "2027-01-01"
 },
 "dublin-barrio-italia": {
-"comunas": [],
+"comunas": [
+"Providencia"
+],
 "nombre": "Dublin Barrio Italia",
-"ultimo": "40% con CMR Falabella",
+"ultimo": "40% con Banco Ripley",
 "visto": "2027-01-01"
 },
 "dulce-barquillo": {
@@ -1930,7 +1934,7 @@
 "Las Condes"
 ],
 "nombre": "Fogón Austral",
-"ultimo": "25% con Itaú",
+"ultimo": "40% con Banco Ripley",
 "visto": "2027-01-01"
 },
 "fogon-del-lenador": {
@@ -2064,7 +2068,7 @@
 "Providencia"
 ],
 "nombre": "Gracielo",
-"ultimo": "40% con Itaú",
+"ultimo": "40% con Banco Ripley",
 "visto": "2027-01-01"
 },
 "gracielo-bar": {
@@ -2354,7 +2358,7 @@
 "Vitacura"
 ],
 "nombre": "Infiltrados",
-"ultimo": "40% con Itaú",
+"ultimo": "40% con Banco Ripley",
 "visto": "2027-01-01"
 },
 "infiltrados-steakbar": {
@@ -2514,7 +2518,7 @@
 ],
 "nombre": "Kansui",
 "ultimo": "40% con Banco Ripley",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "kanuun": {
 "comunas": [
@@ -2603,7 +2607,7 @@
 "Las Condes"
 ],
 "nombre": "Kevin and Bacon",
-"ultimo": "40% con BICE",
+"ultimo": "50% con Banco Ripley",
 "visto": "2027-01-01"
 },
 "kfc": {
@@ -2660,8 +2664,8 @@
 "Lo Barnechea"
 ],
 "nombre": "Kiara Nikkei",
-"ultimo": "50% con BICE",
-"visto": "2026-12-31"
+"ultimo": "50% con Banco Ripley",
+"visto": "2027-01-01"
 },
 "kiara-rgs50": {
 "comunas": [
@@ -2724,7 +2728,7 @@
 ],
 "nombre": "Koychi",
 "ultimo": "40% con Banco Ripley",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "krossbar": {
 "comunas": [
@@ -2800,7 +2804,7 @@
 ],
 "nombre": "Kuntsmann CraftBar",
 "ultimo": "40% con Banco Ripley",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "la-argentina-pizzeria": {
 "comunas": [
@@ -2968,7 +2972,7 @@
 ],
 "nombre": "La Fabbrica",
 "ultimo": "40% con Banco Ripley",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "la-foresta-coffee-cakes": {
 "comunas": [
@@ -3152,7 +3156,7 @@
 ],
 "nombre": "La Sagrada",
 "ultimo": "50% con Banco Consorcio",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "la-sanguchera-del-barrio": {
 "comunas": [
@@ -3219,7 +3223,7 @@
 "Vitacura"
 ],
 "nombre": "La Yunta",
-"ultimo": "40% con Santander",
+"ultimo": "40% con Banco Ripley",
 "visto": "2027-01-01"
 },
 "la-yunta-sandwich-bar": {
@@ -3412,7 +3416,7 @@
 ],
 "nombre": "Los Vikingos",
 "ultimo": "40% con Banco Ripley",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "lovdo": {
 "comunas": [
@@ -3429,7 +3433,7 @@
 ],
 "nombre": "Lulupok",
 "ultimo": "40% con Banco Ripley",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "lumiere": {
 "comunas": [
@@ -3551,12 +3555,13 @@
 },
 "margo": {
 "comunas": [
+"Colina",
 "Las Condes",
 "Lo Barnechea",
 "Providencia"
 ],
 "nombre": "Margó",
-"ultimo": "40% con Cencosud Scotiabank",
+"ultimo": "50% con Banco Ripley",
 "visto": "2027-01-01"
 },
 "maria-clarita": {
@@ -3699,7 +3704,7 @@
 ],
 "nombre": "Millefleur",
 "ultimo": "50% con Banco Consorcio",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "miscelaneo": {
 "comunas": [
@@ -3729,7 +3734,7 @@
 ],
 "nombre": "MIT Burger",
 "ultimo": "50% con Banco Consorcio",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "momiji-ramen": {
 "comunas": [],
@@ -3946,7 +3951,7 @@
 ],
 "nombre": "Ocean Pacific's",
 "ultimo": "40% con Banco Ripley",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "oh-bok-korean-bbq": {
 "comunas": [
@@ -3985,7 +3990,7 @@
 "Las Condes"
 ],
 "nombre": "Olivia Trattoria",
-"ultimo": "40% con Santander",
+"ultimo": "50% con Banco Ripley",
 "visto": "2027-01-01"
 },
 "oporto": {
@@ -4003,6 +4008,15 @@
 "nombre": "Oporto salvaje",
 "ultimo": "40% con BCI",
 "visto": "2026-12-31"
+},
+"ora-bar": {
+"comunas": [
+"Las Condes",
+"Ñuñoa"
+],
+"nombre": "Ora Bar",
+"ultimo": "40% con BICE",
+"visto": "2027-01-01"
 },
 "ora-cafe": {
 "comunas": [
@@ -4248,7 +4262,7 @@
 "Vitacura"
 ],
 "nombre": "Pizzeria Popular",
-"ultimo": "50% con Cencosud Scotiabank",
+"ultimo": "50% con Banco Ripley",
 "visto": "2027-01-01"
 },
 "pizzeria-popular-rgs25": {
@@ -4327,7 +4341,7 @@
 ],
 "nombre": "Pomeriggio",
 "ultimo": "50% con Banco Consorcio",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "pomeriggio-rgs50": {
 "comunas": [
@@ -4547,10 +4561,11 @@
 "Las Condes",
 "Providencia",
 "Santiago",
-"Vitacura"
+"Vitacura",
+"Ñuñoa"
 ],
 "nombre": "Rocoto",
-"ultimo": "40% con CMR Falabella",
+"ultimo": "40% con Banco Ripley",
 "visto": "2027-01-01"
 },
 "roggendorf": {
@@ -4596,8 +4611,8 @@
 "La Reina",
 "Providencia"
 ],
-"nombre": "Rossie la loca",
-"ultimo": "40% con Itaú",
+"nombre": "Rossie La loca",
+"ultimo": "40% con Banco Ripley",
 "visto": "2027-01-01"
 },
 "route-66": {
@@ -4756,7 +4771,7 @@
 ],
 "nombre": "Sanbar",
 "ultimo": "20% con Banco Ripley",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "sangucheria-gorilas": {
 "comunas": [
@@ -5099,7 +5114,7 @@
 "Vitacura"
 ],
 "nombre": "Taringa",
-"ultimo": "40% con CMR Falabella",
+"ultimo": "40% con Banco Ripley",
 "visto": "2027-01-01"
 },
 "taringa-rgs50": {
@@ -5356,8 +5371,8 @@
 "Providencia"
 ],
 "nombre": "TPM",
-"ultimo": "50% con BancoEstado",
-"visto": "2026-12-31"
+"ultimo": "40% con Banco Ripley",
+"visto": "2027-01-01"
 },
 "trattoria-al-dente": {
 "comunas": [],
@@ -5400,7 +5415,7 @@
 "Vitacura"
 ],
 "nombre": "Tropicalia",
-"ultimo": "40% con CMR Falabella",
+"ultimo": "40% con Banco Ripley",
 "visto": "2027-01-01"
 },
 "tropicalia-beer-garden": {
@@ -5441,7 +5456,7 @@
 ],
 "nombre": "Uncle Fletch",
 "ultimo": "40% con Banco Ripley",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "urban-pizzas": {
 "comunas": [],
@@ -5645,7 +5660,7 @@
 ],
 "nombre": "YMA by Coca",
 "ultimo": "50% con Banco Consorcio",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "yma-by-cocoa": {
 "comunas": [

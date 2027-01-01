@@ -1,6 +1,6 @@
 # DescuentosBancos
 
-> Sitio independiente y gratuito que reúne los descuentos en restaurantes, cafés y delivery que publican los bancos y tarjetas de Chile para Santiago, por día, banco y comuna. Los datos se leen de los sitios oficiales de cada banco. Actualizado al 1 de enero: 668 descuentos vigentes.
+> Sitio independiente y gratuito que reúne los descuentos en restaurantes, cafés y delivery que publican los bancos y tarjetas de Chile para Santiago, por día, banco y comuna. Los datos se leen de los sitios oficiales de cada banco. Actualizado al 1 de enero: 712 descuentos vigentes.
 
 Sin afiliación con los bancos. El porcentaje es el máximo y puede variar según tarjeta o local.
 
@@ -8,6 +8,7 @@ Sin afiliación con los bancos. El porcentaje es el máximo y puede variar segú
 
 - [CMR Falabella](https://descuentosbancos.cl/cmr-falabella/): 85 descuentos, 82 de 40% o más, máximo 40%, día con más: martes
 - [Scotiabank](https://descuentosbancos.cl/scotiabank/): 68 descuentos, 52 de 40% o más, máximo 50%, día con más: martes
+- [Banco Ripley](https://descuentosbancos.cl/banco-ripley/): 64 descuentos, 52 de 40% o más, máximo 50%, día con más: jueves
 - [BICE](https://descuentosbancos.cl/bice/): 55 descuentos, 51 de 40% o más, máximo 50%, día con más: jueves
 - [Banco Security](https://descuentosbancos.cl/banco-security/): 51 descuentos, 50 de 40% o más, máximo 50%, día con más: jueves
 - [Santander](https://descuentosbancos.cl/santander/): 53 descuentos, 49 de 40% o más, máximo 50%, día con más: martes
@@ -15,7 +16,7 @@ Sin afiliación con los bancos. El porcentaje es el máximo y puede variar segú
 - [Cencosud Scotiabank](https://descuentosbancos.cl/cencosud-scotiabank/): 43 descuentos, 37 de 40% o más, máximo 50%, día con más: jueves
 - [Banco de Chile](https://descuentosbancos.cl/banco-de-chile/): 144 descuentos, 33 de 40% o más, máximo 50%, día con más: martes
 - [Itaú](https://descuentosbancos.cl/itau/): 33 descuentos, 27 de 40% o más, máximo 40%, día con más: martes
-- [Banco Ripley](https://descuentosbancos.cl/banco-ripley/): 27 descuentos, 20 de 40% o más, máximo 40%, día con más: jueves
+- [Banco Consorcio](https://descuentosbancos.cl/banco-consorcio/): 7 descuentos, 7 de 40% o más, máximo 50%, día con más: lunes
 
 ## Páginas
 
