@@ -47,7 +47,15 @@
 "Colina"
 ],
 "nombre": "Al Pesto",
-"ultimo": "40% con Santander",
+"ultimo": "40% con BCI",
+"visto": "2027-01-01"
+},
+"al-pesto-rgs25": {
+"comunas": [
+"Colina"
+],
+"nombre": "Al Pesto |RGS25",
+"ultimo": "25% con Scotiabank",
 "visto": "2027-01-01"
 },
 "alma-chilanga": {
@@ -63,8 +71,14 @@
 "Vitacura"
 ],
 "nombre": "AM Dulcería",
+"ultimo": "30% con Santander",
+"visto": "2027-01-01"
+},
+"amandine": {
+"comunas": [],
+"nombre": "Amandine",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "amar-chicureo": {
 "comunas": [
@@ -99,10 +113,12 @@
 "visto": "2026-12-31"
 },
 "anima-cocktail-lab": {
-"comunas": [],
+"comunas": [
+"Providencia"
+],
 "nombre": "Anima Cocktail Lab",
-"ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"ultimo": "40% con BCI",
+"visto": "2027-01-01"
 },
 "animal-cocktail-lab": {
 "comunas": [
@@ -113,9 +129,12 @@
 "visto": "2027-01-01"
 },
 "antonella-bar": {
-"comunas": [],
+"comunas": [
+"Las Condes",
+"Vitacura"
+],
 "nombre": "Antonella Bar",
-"ultimo": "20% con Tarjeta Vecino Las Condes",
+"ultimo": "20% con BCI",
 "visto": "2027-01-01"
 },
 "app-mcdonalds": {
@@ -130,20 +149,28 @@
 "ultimo": "40% con Santander",
 "visto": "2027-01-01"
 },
+"argentum": {
+"comunas": [
+"Providencia"
+],
+"nombre": "Argentum",
+"ultimo": "40% con Santander",
+"visto": "2027-01-01"
+},
 "ari-nikkei": {
 "comunas": [
 "Las Condes",
 "Lo Barnechea"
 ],
 "nombre": "Ari Nikkei",
-"ultimo": "40% con BCI",
-"visto": "2026-12-31"
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
 },
 "armentina": {
 "comunas": [],
 "nombre": "Armentina",
 "ultimo": "40% con Banco Ripley",
-"visto": "2026-12-27"
+"visto": "2027-01-01"
 },
 "aurea-restaurant": {
 "comunas": [
@@ -175,7 +202,7 @@
 ],
 "nombre": "Badass",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "bangkok-thai": {
 "comunas": [
@@ -209,7 +236,7 @@
 ],
 "nombre": "Bar Italia",
 "ultimo": "40% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "bar-keller": {
 "comunas": [
@@ -217,13 +244,13 @@
 ],
 "nombre": "Bar Keller",
 "ultimo": "40% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "bar-la-trova": {
 "comunas": [],
 "nombre": "Bar La Trova",
 "ultimo": "20% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "bar-porfirio": {
 "comunas": [
@@ -264,7 +291,9 @@
 "La Florida",
 "La Reina",
 "Las Condes",
+"Lo Barnechea",
 "Peñalolén",
+"Providencia",
 "Vitacura",
 "Ñuñoa"
 ],
@@ -274,14 +303,13 @@
 },
 "barra-chalaca": {
 "comunas": [
-"La Florida",
 "La Reina",
 "Las Condes",
 "Providencia"
 ],
 "nombre": "Barra Chalaca",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "barra-de-pickles": {
 "comunas": [
@@ -296,7 +324,7 @@
 "Colina"
 ],
 "nombre": "Barra Olivo",
-"ultimo": "30% con Banco de Chile",
+"ultimo": "40% con CMR Falabella",
 "visto": "2027-01-01"
 },
 "barrica-94": {
@@ -304,8 +332,8 @@
 "Lo Barnechea"
 ],
 "nombre": "Barrica 94",
-"ultimo": "40% con Banco de Chile",
-"visto": "2026-12-31"
+"ultimo": "40% con BCI",
+"visto": "2027-01-01"
 },
 "barrio-chick-en": {
 "comunas": [
@@ -323,7 +351,7 @@
 ],
 "nombre": "Basking by Aurea",
 "ultimo": "40% con Banco de Chile",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "bassotto-cafe": {
 "comunas": [
@@ -354,7 +382,7 @@
 "Ñuñoa"
 ],
 "nombre": "Berlin Döner Kebab",
-"ultimo": "40% con Santander",
+"ultimo": "40% con CMR Falabella",
 "visto": "2027-01-01"
 },
 "berlin-doner-kebab-justo": {
@@ -364,6 +392,14 @@
 ],
 "nombre": "Berlin Döner Kebab – Justo",
 "ultimo": "30% con Banco de Chile",
+"visto": "2027-01-01"
+},
+"bertazzo-trattoria": {
+"comunas": [
+"Providencia"
+],
+"nombre": "Bertazzo Trattoria",
+"ultimo": "40% con BCI",
 "visto": "2027-01-01"
 },
 "biancolatte": {
@@ -377,13 +413,21 @@
 ],
 "nombre": "Biancolatte",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
+},
+"bistro-cascade": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "Bistro Cascade",
+"ultimo": "40% con CMR Falabella",
+"visto": "2027-01-01"
 },
 "blackdrop-coffee": {
 "comunas": [],
 "nombre": "BlackDrop Coffee",
 "ultimo": "20% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "bloody-mary": {
 "comunas": [
@@ -399,7 +443,7 @@
 ],
 "nombre": "Bocamar",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "boga": {
 "comunas": [
@@ -407,13 +451,13 @@
 ],
 "nombre": "Boga",
 "ultimo": "40% con Banco de Chile",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "boka-sushi": {
 "comunas": [],
 "nombre": "Boka Sushi",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "bomboburger-justo": {
 "comunas": [
@@ -436,13 +480,13 @@
 "comunas": [],
 "nombre": "Boost",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "boru-gohan": {
 "comunas": [],
 "nombre": "Boru Gohan",
 "ultimo": "20% con Banco de Chile",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "bozzo": {
 "comunas": [
@@ -464,7 +508,7 @@
 ],
 "nombre": "Brasas del Arriero",
 "ultimo": "40% con Banco de Chile",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "braseritos": {
 "comunas": [
@@ -479,18 +523,19 @@
 "La Reina"
 ],
 "nombre": "Brontos",
-"ultimo": "20% con BCI",
-"visto": "2026-12-31"
+"ultimo": "40% con Santander",
+"visto": "2027-01-01"
 },
 "brunapoli": {
 "comunas": [
+"La Reina",
 "Las Condes",
 "Lo Barnechea",
 "Vitacura"
 ],
 "nombre": "Brunapoli",
-"ultimo": "40% con Santander",
-"visto": "2026-12-31"
+"ultimo": "50% con Banco de Chile",
+"visto": "2027-01-01"
 },
 "buffalo-wafles": {
 "comunas": [],
@@ -521,6 +566,7 @@
 },
 "burger-king": {
 "comunas": [
+"Estación Central",
 "Huechuraba",
 "Independencia",
 "La Florida",
@@ -538,7 +584,7 @@
 "Ñuñoa"
 ],
 "nombre": "Burger King",
-"ultimo": "40% con Santander",
+"ultimo": "40% con Banco Ripley",
 "visto": "2027-01-01"
 },
 "burgerbeef": {
@@ -559,19 +605,19 @@
 "comunas": [],
 "nombre": "Cabanna",
 "ultimo": "20% con Banco Ripley",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "cafe-cite": {
 "comunas": [],
 "nombre": "Café Cité",
 "ultimo": "20% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "cafe-fika": {
 "comunas": [],
 "nombre": "Café FIKA",
 "ultimo": "20% con Banco Ripley",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "cafe-meche": {
 "comunas": [
@@ -580,6 +626,14 @@
 "nombre": "Café Meche",
 "ultimo": "20% con BCI",
 "visto": "2026-12-31"
+},
+"cafe-recolector": {
+"comunas": [
+"Providencia"
+],
+"nombre": "Café Recolector",
+"ultimo": "40% con BCI",
+"visto": "2027-01-01"
 },
 "cafe-san-blas": {
 "comunas": [],
@@ -612,7 +666,13 @@
 ],
 "nombre": "Cafetería Le Grand de La Fete",
 "ultimo": "20% con Banco de Chile",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
+},
+"cafeteria-nahuelbuta": {
+"comunas": [],
+"nombre": "Cafetería Nahuelbuta",
+"ultimo": "20% con BCI",
+"visto": "2027-01-01"
 },
 "caffe-pascucci": {
 "comunas": [
@@ -642,14 +702,14 @@
 ],
 "nombre": "Calle y Barrio",
 "ultimo": "40% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "cantina-montt": {
 "comunas": [
 "Providencia"
 ],
 "nombre": "Cantina Montt",
-"ultimo": "40% con Itaú",
+"ultimo": "40% con CMR Falabella",
 "visto": "2027-01-01"
 },
 "cantina-varas": {
@@ -657,7 +717,7 @@
 "Providencia"
 ],
 "nombre": "Cantina Varas",
-"ultimo": "40% con Itaú",
+"ultimo": "40% con CMR Falabella",
 "visto": "2027-01-01"
 },
 "caoba-bar": {
@@ -668,13 +728,21 @@
 "ultimo": "40% con BICE",
 "visto": "2027-01-01"
 },
+"caoba-bar-rgs50": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "Caoba Bar |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
+},
 "capogrossi": {
 "comunas": [
 "Vitacura"
 ],
 "nombre": "Capogrossi",
-"ultimo": "50% con Scotiabank",
-"visto": "2026-12-31"
+"ultimo": "50% con Banco de Chile",
+"visto": "2027-01-01"
 },
 "capri": {
 "comunas": [
@@ -683,7 +751,7 @@
 ],
 "nombre": "Capri",
 "ultimo": "40% con Banco de Chile",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "caramagnola": {
 "comunas": [
@@ -724,6 +792,14 @@
 "ultimo": "40% con Banco Ripley",
 "visto": "2027-01-01"
 },
+"carloto": {
+"comunas": [
+"Providencia"
+],
+"nombre": "Carloto",
+"ultimo": "40% con Itaú",
+"visto": "2027-01-01"
+},
 "carmine": {
 "comunas": [
 "Vitacura"
@@ -732,6 +808,14 @@
 "ultimo": "50% con Banco Consorcio",
 "visto": "2026-12-31"
 },
+"carmine-casacostanera-rgs50": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "Carmine - CASACOSTANERA |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
+},
 "carnal": {
 "comunas": [
 "Vitacura"
@@ -739,6 +823,14 @@
 "nombre": "Carnal",
 "ultimo": "40% con Itaú",
 "visto": "2026-12-31"
+},
+"carnal-rgs50": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "Carnal |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
 },
 "carnitas": {
 "comunas": [
@@ -765,6 +857,14 @@
 "ultimo": "50% con Scotiabank",
 "visto": "2026-12-31"
 },
+"casa-las-cujas-santiago-rgs50": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "Casa Las Cujas - Santiago |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
+},
 "casa-mo": {
 "comunas": [
 "Vitacura"
@@ -787,6 +887,12 @@
 "ultimo": "40% con BCI",
 "visto": "2026-12-31"
 },
+"casa-roque": {
+"comunas": [],
+"nombre": "Casa Roque",
+"ultimo": "40% con CMR Falabella",
+"visto": "2027-01-01"
+},
 "casa-santa-brasa": {
 "comunas": [
 "Vitacura"
@@ -794,6 +900,14 @@
 "nombre": "Casa Santa Brasa",
 "ultimo": "50% con Scotiabank",
 "visto": "2026-12-31"
+},
+"casa-santa-brasa-rgs50": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "Casa Santa Brasa |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
 },
 "casa-vitalis": {
 "comunas": [
@@ -809,7 +923,7 @@
 ],
 "nombre": "Casaluz",
 "ultimo": "40% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "cascade-bistro": {
 "comunas": [
@@ -823,13 +937,13 @@
 "comunas": [],
 "nombre": "Castaño",
 "ultimo": "30% con Banco Ripley",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "cava-barrica": {
 "comunas": [],
 "nombre": "Cava & Barrica",
 "ultimo": "20% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "ceiba": {
 "comunas": [
@@ -894,12 +1008,19 @@
 "chili-s": {
 "comunas": [
 "Las Condes",
-"Maipú",
 "Providencia"
 ],
 "nombre": "Chili's",
-"ultimo": "40% con Banco de Chile",
-"visto": "2026-12-31"
+"ultimo": "40% con Cencosud Scotiabank",
+"visto": "2027-01-01"
+},
+"chili-s-isidora-rgs50": {
+"comunas": [
+"Las Condes"
+],
+"nombre": "Chili's Isidora |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
 },
 "china-365": {
 "comunas": [
@@ -924,7 +1045,23 @@
 ],
 "nombre": "China Wok",
 "ultimo": "30% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
+},
+"chiuso": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "Chiuso",
+"ultimo": "20% con Cencosud Scotiabank",
+"visto": "2027-01-01"
+},
+"chiuso-rgs50": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "Chiuso |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
 },
 "chiuso-ristorante": {
 "comunas": [
@@ -932,11 +1069,12 @@
 ],
 "nombre": "Chiuso Ristorante",
 "ultimo": "40% con Itaú",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "ciao-amore": {
 "comunas": [
-"Las Condes"
+"Las Condes",
+"Vitacura"
 ],
 "nombre": "Ciao Amore",
 "ultimo": "40% con BICE",
@@ -946,15 +1084,15 @@
 "comunas": [],
 "nombre": "Ciro's Bar Isidora",
 "ultimo": "40% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "ciros": {
 "comunas": [
 "Las Condes"
 ],
 "nombre": "Ciros",
-"ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"ultimo": "40% con Santander",
+"visto": "2027-01-01"
 },
 "ciudad-vieja": {
 "comunas": [
@@ -970,7 +1108,7 @@
 ],
 "nombre": "Cívico",
 "ultimo": "40% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "club-de-san-miguel": {
 "comunas": [
@@ -978,7 +1116,7 @@
 ],
 "nombre": "Club de San Miguel",
 "ultimo": "20% con Banco de Chile",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "club-gordos": {
 "comunas": [
@@ -996,11 +1134,17 @@
 "ultimo": "20% con Banco de Chile",
 "visto": "2027-01-01"
 },
+"club-pingueral": {
+"comunas": [],
+"nombre": "Club Pingueral",
+"ultimo": "40% con BCI",
+"visto": "2027-01-01"
+},
 "cochinita-taqueria": {
 "comunas": [],
 "nombre": "Cochinita Taquería",
 "ultimo": "20% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "coppelia": {
 "comunas": [
@@ -1011,7 +1155,7 @@
 "Providencia"
 ],
 "nombre": "Coppelia",
-"ultimo": "30% con Banco de Chile",
+"ultimo": "40% con CMR Falabella",
 "visto": "2027-01-01"
 },
 "corrales-del-sur": {
@@ -1039,12 +1183,18 @@
 "visto": "2027-01-01"
 },
 "cosenza": {
+"comunas": [],
+"nombre": "Cosenza",
+"ultimo": "40% con CMR Falabella",
+"visto": "2027-01-01"
+},
+"cosenza-rgs50": {
 "comunas": [
 "Vitacura"
 ],
-"nombre": "Cosenza",
-"ultimo": "50% con Banco Consorcio",
-"visto": "2026-12-31"
+"nombre": "Cosenza |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
 },
 "crepe-delicious": {
 "comunas": [
@@ -1054,9 +1204,17 @@
 "ultimo": "20% con Banco de Chile",
 "visto": "2027-01-01"
 },
+"criollazo": {
+"comunas": [
+"Providencia"
+],
+"nombre": "Criollazo",
+"ultimo": "40% con BCI",
+"visto": "2027-01-01"
+},
 "crudo-sin-censura": {
 "comunas": [],
-"nombre": "Crudo sin Censura",
+"nombre": "Crudo Sin Censura",
 "ultimo": "40% con BICE",
 "visto": "2027-01-01"
 },
@@ -1066,6 +1224,14 @@
 ],
 "nombre": "Cuerovaca",
 "ultimo": "50% con BICE",
+"visto": "2027-01-01"
+},
+"cuerovaca-rgs50": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "Cuerovaca |RGS50",
+"ultimo": "50% con Scotiabank",
 "visto": "2027-01-01"
 },
 "curacaribs": {
@@ -1105,8 +1271,8 @@
 "Las Condes"
 ],
 "nombre": "Danés",
-"ultimo": "40% con BCI",
-"visto": "2026-12-31"
+"ultimo": "40% con CMR Falabella",
+"visto": "2027-01-01"
 },
 "danubio-azul": {
 "comunas": [
@@ -1114,7 +1280,7 @@
 ],
 "nombre": "Danubio Azul",
 "ultimo": "40% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "de-barrio": {
 "comunas": [
@@ -1122,7 +1288,7 @@
 ],
 "nombre": "De Barrio",
 "ultimo": "40% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "de-pura-madre": {
 "comunas": [],
@@ -1139,6 +1305,20 @@
 "nombre": "Delivery Gourmet",
 "ultimo": "30% con Santander",
 "visto": "2026-12-31"
+},
+"demencia": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "Demencia",
+"ultimo": "40% con Santander",
+"visto": "2027-01-01"
+},
+"descorcha": {
+"comunas": [],
+"nombre": "Descorcha",
+"ultimo": "40% con Santander",
+"visto": "2027-01-01"
 },
 "di-varas-pizzas-y-pastas": {
 "comunas": [
@@ -1195,8 +1375,16 @@
 "Providencia"
 ],
 "nombre": "Do Sushi",
-"ultimo": "40% con BCI",
-"visto": "2026-12-31"
+"ultimo": "40% con Banco de Chile",
+"visto": "2027-01-01"
+},
+"do-sushi-rgs50": {
+"comunas": [
+"Providencia"
+],
+"nombre": "DO Sushi |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
 },
 "docetrece": {
 "comunas": [
@@ -1222,7 +1410,24 @@
 ],
 "nombre": "Doga Nikkei",
 "ultimo": "40% con Itaú",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
+},
+"doga-rgs50": {
+"comunas": [
+"Las Condes"
+],
+"nombre": "Doga |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
+},
+"doga-sushi": {
+"comunas": [
+"Las Condes",
+"Vitacura"
+],
+"nombre": "Doga Sushi",
+"ultimo": "40% con Banco de Chile",
+"visto": "2027-01-01"
 },
 "doggis": {
 "comunas": [
@@ -1250,8 +1455,8 @@
 "Ñuñoa"
 ],
 "nombre": "Doggis",
-"ultimo": "40% con Banco de Chile",
-"visto": "2026-12-31"
+"ultimo": "30% con Banco de Chile",
+"visto": "2027-01-01"
 },
 "domino": {
 "comunas": [
@@ -1276,10 +1481,26 @@
 },
 "domino-s-pizza": {
 "comunas": [
-"Las Condes"
+"Buin",
+"Colina",
+"Estación Central",
+"Huechuraba",
+"La Florida",
+"Las Condes",
+"Macul",
+"Maipú",
+"Peñalolén",
+"Providencia",
+"Puente Alto",
+"Quilicura",
+"Recoleta",
+"San Miguel",
+"Santiago",
+"Vitacura",
+"Ñuñoa"
 ],
 "nombre": "Domino's Pizza",
-"ultimo": "30% con Tarjeta Vecino Las Condes",
+"ultimo": "40% con Banco de Chile",
 "visto": "2027-01-01"
 },
 "don-carlos": {
@@ -1288,6 +1509,14 @@
 ],
 "nombre": "Don Carlos",
 "ultimo": "50% con BICE",
+"visto": "2027-01-01"
+},
+"don-carlos-rgs50": {
+"comunas": [
+"Las Condes"
+],
+"nombre": "Don Carlos |RGS50",
+"ultimo": "50% con Scotiabank",
 "visto": "2027-01-01"
 },
 "don-teo-las-condes": {
@@ -1303,8 +1532,16 @@
 "Las Condes"
 ],
 "nombre": "Don Vito",
+"ultimo": "40% con Cencosud Scotiabank",
+"visto": "2027-01-01"
+},
+"don-vito-rgs50": {
+"comunas": [
+"Las Condes"
+],
+"nombre": "Don Vito |RGS50",
 "ultimo": "50% con Scotiabank",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "donde-naresh": {
 "comunas": [
@@ -1312,15 +1549,21 @@
 ],
 "nombre": "Donde Naresh",
 "ultimo": "20% con Banco de Chile",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
-"dublin-barrio-italia": {
+"dublin": {
 "comunas": [
 "Providencia"
 ],
+"nombre": "Dublin",
+"ultimo": "40% con Santander",
+"visto": "2027-01-01"
+},
+"dublin-barrio-italia": {
+"comunas": [],
 "nombre": "Dublin Barrio Italia",
-"ultimo": "40% con Banco Ripley",
-"visto": "2026-12-31"
+"ultimo": "40% con CMR Falabella",
+"visto": "2027-01-01"
 },
 "dulce-barquillo": {
 "comunas": [],
@@ -1332,7 +1575,13 @@
 "comunas": [],
 "nombre": "Dulce Karina",
 "ultimo": "20% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
+},
+"dulce-y-fuego": {
+"comunas": [],
+"nombre": "Dulce y Fuego",
+"ultimo": "40% con BCI",
+"visto": "2027-01-01"
 },
 "dulceria-frutillar": {
 "comunas": [
@@ -1360,8 +1609,8 @@
 "Las Condes"
 ],
 "nombre": "Dulces Issa",
-"ultimo": "40% con Banco Security",
-"visto": "2026-12-31"
+"ultimo": "40% con Banco Ripley",
+"visto": "2027-01-01"
 },
 "dunkin": {
 "comunas": [
@@ -1389,7 +1638,7 @@
 ],
 "nombre": "Dunkin",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "ecook": {
 "comunas": [],
@@ -1403,7 +1652,7 @@
 ],
 "nombre": "Ekeko",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "el-bodegon": {
 "comunas": [
@@ -1411,7 +1660,7 @@
 ],
 "nombre": "El Bodegon",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "el-bodegon-la-argentina-pizzeria": {
 "comunas": [
@@ -1422,16 +1671,10 @@
 "visto": "2026-12-31"
 },
 "el-cafe-rosa": {
-"comunas": [
-"Colina",
-"La Florida",
-"Peñalolén",
-"Providencia",
-"Vitacura"
-],
+"comunas": [],
 "nombre": "El Café Rosa",
-"ultimo": "50% con Scotiabank",
-"visto": "2026-12-31"
+"ultimo": "20% con BCI",
+"visto": "2027-01-01"
 },
 "el-club-del-ramen": {
 "comunas": [
@@ -1440,6 +1683,14 @@
 "nombre": "El Club del Ramen",
 "ultimo": "40% con BCI",
 "visto": "2026-12-31"
+},
+"el-cruton": {
+"comunas": [
+"Las Condes"
+],
+"nombre": "El Crutón",
+"ultimo": "20% con BCI",
+"visto": "2027-01-01"
 },
 "el-distrito": {
 "comunas": [],
@@ -1453,7 +1704,7 @@
 ],
 "nombre": "El Fogón Austral",
 "ultimo": "40% con Cencosud Scotiabank",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "el-huerto": {
 "comunas": [
@@ -1475,7 +1726,7 @@
 ],
 "nombre": "El japones",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "el-meson-de-la-patagonia": {
 "comunas": [
@@ -1484,6 +1735,14 @@
 "nombre": "El mesón de la Patagonia",
 "ultimo": "40% con Banco de Chile",
 "visto": "2026-12-31"
+},
+"el-meson-de-la-patagonia-rgs50": {
+"comunas": [
+"Lo Barnechea"
+],
+"nombre": "El Mesón De La Patagonia |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
 },
 "el-meson-nerudiano": {
 "comunas": [
@@ -1501,7 +1760,7 @@
 ],
 "nombre": "El Quincho del Cacho",
 "ultimo": "40% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "el-rey": {
 "comunas": [
@@ -1567,19 +1826,27 @@
 "ultimo": "50% con Scotiabank",
 "visto": "2026-12-31"
 },
+"enebro-rgs50": {
+"comunas": [
+"Las Condes"
+],
+"nombre": "Enebro |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
+},
 "enrique-tomas": {
 "comunas": [
 "Providencia"
 ],
 "nombre": "Enrique Tomás",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "eskenazo": {
 "comunas": [],
 "nombre": "Eskenazo",
 "ultimo": "40% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "espacio-camposano": {
 "comunas": [
@@ -1587,13 +1854,13 @@
 ],
 "nombre": "Espacio Camposano",
 "ultimo": "20% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "espiga-bolleria": {
 "comunas": [],
 "nombre": "Espiga Bollería",
 "ultimo": "20% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "estacion-tropera": {
 "comunas": [
@@ -1601,7 +1868,7 @@
 ],
 "nombre": "Estación Tropera",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "exo-bar": {
 "comunas": [
@@ -1616,8 +1883,8 @@
 "Vitacura"
 ],
 "nombre": "Exò Nuit",
-"ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"ultimo": "40% con Banco Security",
+"visto": "2027-01-01"
 },
 "expendio": {
 "comunas": [
@@ -1625,7 +1892,7 @@
 ],
 "nombre": "Expendio",
 "ultimo": "40% con Banco de Chile",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "expendio-montt": {
 "comunas": [
@@ -1641,7 +1908,7 @@
 ],
 "nombre": "Falafel Republic",
 "ultimo": "20% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "fast-not-junk": {
 "comunas": [
@@ -1729,6 +1996,14 @@
 "ultimo": "50% con BancoEstado",
 "visto": "2026-12-31"
 },
+"galpon-italia-rgs50": {
+"comunas": [
+"Providencia"
+],
+"nombre": "Galpón Italia |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
+},
 "gatopardo-bistro": {
 "comunas": [
 "Vitacura"
@@ -1750,7 +2025,7 @@
 "get-it": {
 "comunas": [],
 "nombre": "Get it",
-"ultimo": "40% con Banco Ripley",
+"ultimo": "20% con Banco Ripley",
 "visto": "2027-01-01"
 },
 "giulietta-ristorante": {
@@ -1782,6 +2057,14 @@
 ],
 "nombre": "Gorilas",
 "ultimo": "20% con Banco de Chile",
+"visto": "2027-01-01"
+},
+"gracielo": {
+"comunas": [
+"Providencia"
+],
+"nombre": "Gracielo",
+"ultimo": "40% con Itaú",
 "visto": "2027-01-01"
 },
 "gracielo-bar": {
@@ -1828,14 +2111,22 @@
 "ultimo": "30% con Banco de Chile",
 "visto": "2027-01-01"
 },
+"guachita-culebra": {
+"comunas": [
+"Providencia"
+],
+"nombre": "Guachita Culebra",
+"ultimo": "40% con Itaú",
+"visto": "2027-01-01"
+},
 "gueros": {
 "comunas": [
 "Providencia",
 "Ñuñoa"
 ],
 "nombre": "Güeros",
-"ultimo": "50% con BancoEstado",
-"visto": "2026-12-31"
+"ultimo": "40% con BCI",
+"visto": "2027-01-01"
 },
 "hacienda-el-llano": {
 "comunas": [
@@ -1860,14 +2151,14 @@
 "Ñuñoa"
 ],
 "nombre": "Happy Days Waffles",
-"ultimo": "30% con Banco de Chile",
+"ultimo": "30% con BCI",
 "visto": "2027-01-01"
 },
 "happy-gelato": {
 "comunas": [],
 "nombre": "Happy Gelato",
 "ultimo": "40% con Banco Ripley",
-"visto": "2026-12-27"
+"visto": "2027-01-01"
 },
 "happy-gelato-justo": {
 "comunas": [
@@ -1887,7 +2178,7 @@
 "Vitacura"
 ],
 "nombre": "Heladeria Larrs",
-"ultimo": "30% con Banco de Chile",
+"ultimo": "30% con BCI",
 "visto": "2027-01-01"
 },
 "heladerias-savory": {
@@ -1913,7 +2204,7 @@
 "comunas": [],
 "nombre": "Helados Mó",
 "ultimo": "40% con Banco Ripley",
-"visto": "2026-12-27"
+"visto": "2027-01-01"
 },
 "helados-timaukel": {
 "comunas": [],
@@ -1936,7 +2227,7 @@
 ],
 "nombre": "Hijo del Inca",
 "ultimo": "40% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "hijo-del-sol": {
 "comunas": [
@@ -1957,7 +2248,7 @@
 ],
 "nombre": "Hijo Del Sol Santiago",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "hocha-justo": {
 "comunas": [
@@ -1992,6 +2283,14 @@
 "ultimo": "50% con Scotiabank",
 "visto": "2026-12-31"
 },
+"ica-restaurante-rgs50": {
+"comunas": [
+"Las Condes"
+],
+"nombre": "ICA Restaurante |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
+},
 "il-mascarpone-justo": {
 "comunas": [
 "Las Condes",
@@ -2014,7 +2313,7 @@
 "Providencia"
 ],
 "nombre": "Impasto",
-"ultimo": "30% con Banco de Chile",
+"ultimo": "40% con BCI",
 "visto": "2027-01-01"
 },
 "inagi-justo": {
@@ -2055,8 +2354,8 @@
 "Vitacura"
 ],
 "nombre": "Infiltrados",
-"ultimo": "40% con Banco Ripley",
-"visto": "2026-12-31"
+"ultimo": "40% con Itaú",
+"visto": "2027-01-01"
 },
 "infiltrados-steakbar": {
 "comunas": [
@@ -2066,6 +2365,12 @@
 "ultimo": "40% con BICE",
 "visto": "2027-01-01"
 },
+"jackie-guiloff": {
+"comunas": [],
+"nombre": "Jackie Guiloff",
+"ultimo": "30% con CMR Falabella",
+"visto": "2027-01-01"
+},
 "jalisco": {
 "comunas": [
 "Las Condes",
@@ -2073,7 +2378,7 @@
 ],
 "nombre": "Jalisco",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "jardin-mallinkrodt": {
 "comunas": [
@@ -2098,7 +2403,7 @@
 ],
 "nombre": "Je Suis Raclette",
 "ultimo": "20% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "jeronimo": {
 "comunas": [
@@ -2106,6 +2411,14 @@
 ],
 "nombre": "Jerónimo",
 "ultimo": "50% con BICE",
+"visto": "2027-01-01"
+},
+"jeronimo-rgs50": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "Jeronimo |RGS50",
+"ultimo": "50% con Scotiabank",
 "visto": "2027-01-01"
 },
 "jimmy-john-s": {
@@ -2145,14 +2458,14 @@
 "Ñuñoa"
 ],
 "nombre": "Juan Maestro",
-"ultimo": "40% con Banco de Chile",
-"visto": "2026-12-31"
+"ultimo": "40% con CMR Falabella",
+"visto": "2027-01-01"
 },
 "juan-valdez": {
 "comunas": [],
 "nombre": "Juan Valdez",
-"ultimo": "40% con BCI",
-"visto": "2026-12-31"
+"ultimo": "40% con CMR Falabella",
+"visto": "2027-01-01"
 },
 "juicy-lucy": {
 "comunas": [
@@ -2162,20 +2475,24 @@
 "ultimo": "25% con Tarjeta Vecino Las Condes",
 "visto": "2027-01-01"
 },
+"jumank-korean-bbq": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "Jumank korean bbq",
+"ultimo": "40% con Santander",
+"visto": "2027-01-01"
+},
 "just-burger": {
 "comunas": [
 "Huechuraba",
 "La Reina",
-"Las Condes",
-"Maipú",
-"Peñalolén",
 "Providencia",
-"Santiago",
-"Vitacura"
+"San Miguel"
 ],
 "nombre": "Just Burger",
-"ultimo": "50% con BancoEstado",
-"visto": "2026-12-31"
+"ultimo": "40% con Banco Ripley",
+"visto": "2027-01-01"
 },
 "justo": {
 "comunas": [],
@@ -2189,7 +2506,7 @@
 ],
 "nombre": "Kairos garden",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "kansui": {
 "comunas": [
@@ -2229,7 +2546,7 @@
 ],
 "nombre": "Kató Tasty Caos",
 "ultimo": "40% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "kechua": {
 "comunas": [
@@ -2238,8 +2555,17 @@
 "Ñuñoa"
 ],
 "nombre": "Kechua",
-"ultimo": "50% con BancoEstado",
-"visto": "2026-12-31"
+"ultimo": "40% con BCI",
+"visto": "2027-01-01"
+},
+"kento": {
+"comunas": [
+"Las Condes",
+"Vitacura"
+],
+"nombre": "Kento",
+"ultimo": "40% con Cencosud Scotiabank",
+"visto": "2027-01-01"
 },
 "kento-gourmet": {
 "comunas": [
@@ -2248,7 +2574,7 @@
 ],
 "nombre": "Kento Gourmet",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "kento-sushi": {
 "comunas": [
@@ -2311,12 +2637,14 @@
 ],
 "nombre": "KFC",
 "ultimo": "30% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "kiara": {
-"comunas": [],
+"comunas": [
+"Lo Barnechea"
+],
 "nombre": "Kiara",
-"ultimo": "30% con Tarjeta Vecino Las Condes",
+"ultimo": "50% con Cencosud Scotiabank",
 "visto": "2027-01-01"
 },
 "kiara-nikei": {
@@ -2325,7 +2653,7 @@
 ],
 "nombre": "Kiara Nikei",
 "ultimo": "40% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "kiara-nikkei": {
 "comunas": [
@@ -2335,13 +2663,21 @@
 "ultimo": "50% con BICE",
 "visto": "2026-12-31"
 },
+"kiara-rgs50": {
+"comunas": [
+"Lo Barnechea"
+],
+"nombre": "Kiara |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
+},
 "kila-coffee": {
 "comunas": [
 "Ñuñoa"
 ],
 "nombre": "Kila Coffee",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "kleine-kneipe": {
 "comunas": [
@@ -2396,7 +2732,7 @@
 ],
 "nombre": "Krossbar",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "krossbar-borderio": {
 "comunas": [
@@ -2439,6 +2775,24 @@
 "ultimo": "40% con Cencosud Scotiabank",
 "visto": "2026-12-31"
 },
+"kunstmann-orrego-luco": {
+"comunas": [
+"La Florida",
+"Providencia"
+],
+"nombre": "Kunstmann Orrego Luco",
+"ultimo": "40% con Cencosud Scotiabank",
+"visto": "2027-01-01"
+},
+"kunstmann-vespucio": {
+"comunas": [
+"La Florida",
+"Providencia"
+],
+"nombre": "Kunstmann Vespucio",
+"ultimo": "40% con Cencosud Scotiabank",
+"visto": "2027-01-01"
+},
 "kuntsmann-craftbar": {
 "comunas": [
 "La Florida",
@@ -2466,7 +2820,7 @@
 "Providencia"
 ],
 "nombre": "La Bifería",
-"ultimo": "20% con Tarjeta Vecino Providencia",
+"ultimo": "40% con Santander",
 "visto": "2027-01-01"
 },
 "la-birreria": {
@@ -2475,7 +2829,7 @@
 ],
 "nombre": "La Birrería",
 "ultimo": "40% con Banco de Chile",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "la-bonaerense": {
 "comunas": [
@@ -2501,7 +2855,7 @@
 ],
 "nombre": "La Cabrera",
 "ultimo": "50% con Cencosud Scotiabank",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "la-cabrera-al-paso": {
 "comunas": [
@@ -2525,7 +2879,21 @@
 ],
 "nombre": "La Campiña Cocina Francesa",
 "ultimo": "40% con Itaú",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
+},
+"la-campina-francesa-rgs50": {
+"comunas": [
+"Lo Barnechea"
+],
+"nombre": "La Campiña Francesa |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
+},
+"la-casa-vieja": {
+"comunas": [],
+"nombre": "La casa Vieja",
+"ultimo": "40% con BCI",
+"visto": "2027-01-01"
 },
 "la-casona-del-aji": {
 "comunas": [
@@ -2548,7 +2916,23 @@
 "Vitacura"
 ],
 "nombre": "La Cocina de Javier",
-"ultimo": "30% con Banco de Chile",
+"ultimo": "50% con BCI",
+"visto": "2027-01-01"
+},
+"la-cocina-de-javier-rgs25": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "La Cocina de Javier |RGS25",
+"ultimo": "25% con Scotiabank",
+"visto": "2027-01-01"
+},
+"la-cocina-de-javier-rgs50": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "La Cocina de Javier |RGS50",
+"ultimo": "50% con Scotiabank",
 "visto": "2027-01-01"
 },
 "la-dicha": {
@@ -2556,7 +2940,7 @@
 "Vitacura"
 ],
 "nombre": "La Dicha",
-"ultimo": "50% con Santander",
+"ultimo": "50% con Banco Security",
 "visto": "2027-01-01"
 },
 "la-divina-comida": {
@@ -2570,6 +2954,7 @@
 "la-dulceria-apoquindo": {
 "comunas": [
 "Las Condes",
+"Lo Barnechea",
 "Peñalolén"
 ],
 "nombre": "La Dulcería Apoquindo",
@@ -2623,7 +3008,7 @@
 ],
 "nombre": "La Jungla Store",
 "ultimo": "40% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "la-maestranza": {
 "comunas": [
@@ -2632,7 +3017,7 @@
 ],
 "nombre": "La Maestranza",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "la-mesa": {
 "comunas": [
@@ -2640,6 +3025,20 @@
 ],
 "nombre": "La Mesa",
 "ultimo": "50% con Santander",
+"visto": "2027-01-01"
+},
+"la-mesa-diaria-by-get-it": {
+"comunas": [],
+"nombre": "La Mesa Diaria by Get It",
+"ultimo": "40% con Banco Ripley",
+"visto": "2027-01-01"
+},
+"la-mesa-rgs50": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "La Mesa | RGS50",
+"ultimo": "50% con Scotiabank",
 "visto": "2027-01-01"
 },
 "la-murta": {
@@ -2665,7 +3064,23 @@
 ],
 "nombre": "La Parrilla del Guaton Jerez",
 "ultimo": "50% con Scotiabank",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
+},
+"la-parrilla-del-guaton-jerez-rgs25": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "La Parrilla del Guatón Jerez |RGS25",
+"ultimo": "25% con Scotiabank",
+"visto": "2027-01-01"
+},
+"la-parrilla-del-guaton-jerez-rgs50": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "La Parrilla del Guatón Jerez |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
 },
 "la-patrona": {
 "comunas": [
@@ -2673,16 +3088,15 @@
 ],
 "nombre": "La patrona",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "la-piazza": {
 "comunas": [
-"La Florida",
 "Las Condes"
 ],
 "nombre": "La piazza",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "la-piojera": {
 "comunas": [
@@ -2714,7 +3128,7 @@
 ],
 "nombre": "La Plâce",
 "ultimo": "40% con BICE",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "la-place-pasteleria": {
 "comunas": [
@@ -2744,19 +3158,18 @@
 "comunas": [
 "La Reina",
 "Providencia",
-"Puente Alto",
 "Santiago"
 ],
 "nombre": "La sanguchera del barrio",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "la-santoria": {
 "comunas": [
 "Providencia"
 ],
 "nombre": "La Santoría",
-"ultimo": "40% con BICE",
+"ultimo": "40% con BCI",
 "visto": "2027-01-01"
 },
 "la-sociedad": {
@@ -2764,8 +3177,16 @@
 "Lo Barnechea"
 ],
 "nombre": "La Sociedad",
-"ultimo": "50% con Banco de Chile",
-"visto": "2026-12-31"
+"ultimo": "40% con Santander",
+"visto": "2027-01-01"
+},
+"la-sociedad-rgs50": {
+"comunas": [
+"Lo Barnechea"
+],
+"nombre": "La Sociedad |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
 },
 "la-tabla": {
 "comunas": [
@@ -2773,7 +3194,13 @@
 ],
 "nombre": "La Tabla",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
+},
+"la-tranca": {
+"comunas": [],
+"nombre": "La Tranca",
+"ultimo": "40% con Banco Security",
+"visto": "2027-01-01"
 },
 "la-vinoteca": {
 "comunas": [
@@ -2783,7 +3210,7 @@
 ],
 "nombre": "La Vinoteca",
 "ultimo": "40% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "la-yunta": {
 "comunas": [
@@ -2792,8 +3219,18 @@
 "Vitacura"
 ],
 "nombre": "La Yunta",
-"ultimo": "40% con Banco Ripley",
-"visto": "2026-12-31"
+"ultimo": "40% con Santander",
+"visto": "2027-01-01"
+},
+"la-yunta-sandwich-bar": {
+"comunas": [
+"Las Condes",
+"Providencia",
+"Vitacura"
+],
+"nombre": "La Yunta Sandwich & Bar",
+"ultimo": "30% con Itaú",
+"visto": "2027-01-01"
 },
 "lam-burguesa": {
 "comunas": [],
@@ -2815,7 +3252,7 @@
 "Lo Barnechea",
 "Providencia"
 ],
-"nombre": "Lärrs",
+"nombre": "Larrs",
 "ultimo": "40% con BICE",
 "visto": "2027-01-01"
 },
@@ -2858,10 +3295,14 @@
 "visto": "2027-01-01"
 },
 "leonidas": {
-"comunas": [],
+"comunas": [
+"Las Condes",
+"Providencia",
+"Vitacura"
+],
 "nombre": "Leonidas",
-"ultimo": "30% con CMR Falabella",
-"visto": "2026-12-31"
+"ultimo": "40% con Banco Security",
+"visto": "2027-01-01"
 },
 "libertario-coffee": {
 "comunas": [
@@ -2869,7 +3310,13 @@
 ],
 "nombre": "Libertario Coffee",
 "ultimo": "40% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
+},
+"liberte-chocolat": {
+"comunas": [],
+"nombre": "Liberté Chocolat",
+"ultimo": "20% con BCI",
+"visto": "2027-01-01"
 },
 "lila-restaurant": {
 "comunas": [
@@ -2901,7 +3348,7 @@
 ],
 "nombre": "Local Burger",
 "ultimo": "40% con Banco de Chile",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "local-burger-justo": {
 "comunas": [
@@ -2918,8 +3365,16 @@
 "Providencia"
 ],
 "nombre": "Lola Bar",
+"ultimo": "40% con Cencosud Scotiabank",
+"visto": "2027-01-01"
+},
+"lola-bar-rgs50": {
+"comunas": [
+"Providencia"
+],
+"nombre": "Lola Bar |RGS50",
 "ultimo": "50% con Scotiabank",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "lomo-de-la-fuente": {
 "comunas": [
@@ -2981,7 +3436,7 @@
 "Las Condes"
 ],
 "nombre": "Lumiere",
-"ultimo": "40% con BICE",
+"ultimo": "50% con Banco de Chile",
 "visto": "2027-01-01"
 },
 "lumiere-bistro": {
@@ -2997,8 +3452,8 @@
 "Vitacura"
 ],
 "nombre": "Maillard",
-"ultimo": "50% con Scotiabank",
-"visto": "2026-12-31"
+"ultimo": "40% con Santander",
+"visto": "2027-01-01"
 },
 "majestic": {
 "comunas": [
@@ -3006,6 +3461,14 @@
 ],
 "nombre": "Majestic",
 "ultimo": "30% con Banco de Chile",
+"visto": "2027-01-01"
+},
+"majka": {
+"comunas": [
+"La Reina"
+],
+"nombre": "Majka",
+"ultimo": "40% con Banco de Chile",
 "visto": "2027-01-01"
 },
 "majka-bistro": {
@@ -3051,9 +3514,9 @@
 },
 "mamma-mia": {
 "comunas": [
+"La Florida",
 "Las Condes",
-"Providencia",
-"Puente Alto"
+"Providencia"
 ],
 "nombre": "Mamma mia",
 "ultimo": "40% con CMR Falabella",
@@ -3075,8 +3538,8 @@
 "Santiago"
 ],
 "nombre": "Mamut",
-"ultimo": "40% con BCI",
-"visto": "2026-12-31"
+"ultimo": "40% con Banco Ripley",
+"visto": "2027-01-01"
 },
 "mandala-food-bar": {
 "comunas": [
@@ -3094,7 +3557,7 @@
 ],
 "nombre": "Margó",
 "ultimo": "40% con Cencosud Scotiabank",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "maria-clarita": {
 "comunas": [],
@@ -3145,7 +3608,21 @@
 ],
 "nombre": "Marriott",
 "ultimo": "40% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
+},
+"maske-sandwich": {
+"comunas": [
+"Las Condes"
+],
+"nombre": "Maske Sandwich",
+"ultimo": "20% con Itaú",
+"visto": "2027-01-01"
+},
+"mastercard-claro-arena": {
+"comunas": [],
+"nombre": "Mastercard - Claro Arena",
+"ultimo": "10% con Banco Security",
+"visto": "2027-01-01"
 },
 "mattarello-justo": {
 "comunas": [
@@ -3159,7 +3636,7 @@
 "comunas": [],
 "nombre": "McDonald's",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "melinas": {
 "comunas": [
@@ -3169,7 +3646,7 @@
 ],
 "nombre": "Melinas",
 "ultimo": "40% con Banco Security",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "melt-pizzas": {
 "comunas": [
@@ -3205,7 +3682,7 @@
 ],
 "nombre": "Miela",
 "ultimo": "30% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "mila": {
 "comunas": [
@@ -3214,7 +3691,7 @@
 ],
 "nombre": "Milá",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "millefleur": {
 "comunas": [
@@ -3230,7 +3707,7 @@
 ],
 "nombre": "Miscelaneo",
 "ultimo": "40% con Banco de Chile",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "misky-mikuy": {
 "comunas": [
@@ -3265,7 +3742,7 @@
 "Providencia"
 ],
 "nombre": "Moscowa Restobar",
-"ultimo": "20% con Banco de Chile",
+"ultimo": "40% con Santander",
 "visto": "2027-01-01"
 },
 "mountain-kaffee": {
@@ -3274,7 +3751,7 @@
 ],
 "nombre": "Mountain Kaffee",
 "ultimo": "20% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "mr-pretzel": {
 "comunas": [
@@ -3282,13 +3759,13 @@
 ],
 "nombre": "Mr Pretzel",
 "ultimo": "40% con Itaú",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "mr-pretzels": {
 "comunas": [],
 "nombre": "Mr pretzels",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "mr-sabroso": {
 "comunas": [
@@ -3318,7 +3795,7 @@
 ],
 "nombre": "Muu grill",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "my-hero": {
 "comunas": [
@@ -3342,15 +3819,15 @@
 ],
 "nombre": "Nana's Fruit",
 "ultimo": "40% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "naoki": {
 "comunas": [
 "Vitacura"
 ],
 "nombre": "Naoki",
-"ultimo": "40% con BICE",
-"visto": "2026-12-31"
+"ultimo": "40% con CMR Falabella",
+"visto": "2027-01-01"
 },
 "natura-sushi-justo": {
 "comunas": [
@@ -3366,7 +3843,7 @@
 ],
 "nombre": "Nelí",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "nice-to-meat": {
 "comunas": [],
@@ -3382,6 +3859,14 @@
 "ultimo": "50% con BancoEstado",
 "visto": "2026-12-31"
 },
+"nolia": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "Nolia",
+"ultimo": "40% con Banco de Chile",
+"visto": "2027-01-01"
+},
 "nomade-nikkei": {
 "comunas": [
 "Buin"
@@ -3396,7 +3881,7 @@
 ],
 "nombre": "Nook",
 "ultimo": "40% con Banco Security",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "nook-heladeria": {
 "comunas": [
@@ -3411,8 +3896,8 @@
 "Providencia"
 ],
 "nombre": "Norai",
-"ultimo": "40% con BCI",
-"visto": "2026-12-31"
+"ultimo": "40% con Santander",
+"visto": "2027-01-01"
 },
 "nosu": {
 "comunas": [
@@ -3428,7 +3913,7 @@
 ],
 "nombre": "Now Restaurant & Pub",
 "ultimo": "20% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "nowas-cantina": {
 "comunas": [
@@ -3471,6 +3956,14 @@
 "ultimo": "50% con Scotiabank",
 "visto": "2026-12-31"
 },
+"oia": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "OIA",
+"ultimo": "20% con BCI",
+"visto": "2027-01-01"
+},
 "okei-sushi-justo": {
 "comunas": [
 "Peñalolén"
@@ -3492,7 +3985,15 @@
 "Las Condes"
 ],
 "nombre": "Olivia Trattoria",
-"ultimo": "15% con Tarjeta Vecino Las Condes",
+"ultimo": "40% con Santander",
+"visto": "2027-01-01"
+},
+"oporto": {
+"comunas": [
+"Las Condes"
+],
+"nombre": "Oporto",
+"ultimo": "40% con Banco de Chile",
 "visto": "2027-01-01"
 },
 "oporto-salvaje": {
@@ -3517,6 +4018,12 @@
 "ultimo": "40% con Banco Ripley",
 "visto": "2027-01-01"
 },
+"ora-coffee-black": {
+"comunas": [],
+"nombre": "Ora Coffee (Black)",
+"ultimo": "40% con Banco Ripley",
+"visto": "2027-01-01"
+},
 "otto-cocina-y-cafe": {
 "comunas": [
 "Providencia"
@@ -3530,14 +4037,38 @@
 "Providencia"
 ],
 "nombre": "Pad Thai",
-"ultimo": "40% con Banco de Chile",
-"visto": "2026-12-31"
+"ultimo": "40% con Itaú",
+"visto": "2027-01-01"
+},
+"paddock-1904-rgs50": {
+"comunas": [
+"Independencia"
+],
+"nombre": "Paddock 1904 |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
+},
+"palacio-danubio-azul": {
+"comunas": [
+"Las Condes"
+],
+"nombre": "Palacio Danubio Azul",
+"ultimo": "40% con Cencosud Scotiabank",
+"visto": "2027-01-01"
+},
+"palacio-danubio-azul-rgs50": {
+"comunas": [
+"Las Condes"
+],
+"nombre": "Palacio Danubio Azul |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
 },
 "pan-paula": {
 "comunas": [],
 "nombre": "Pan Paula",
 "ultimo": "20% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "panchita": {
 "comunas": [
@@ -3545,13 +4076,21 @@
 ],
 "nombre": "Panchita",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "papa-johns": {
 "comunas": [],
 "nombre": "Papa Johns",
 "ultimo": "40% con Banco Ripley",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
+},
+"parigo": {
+"comunas": [
+"Las Condes"
+],
+"nombre": "Parigó",
+"ultimo": "50% con Banco de Chile",
+"visto": "2027-01-01"
 },
 "paris-texas": {
 "comunas": [
@@ -3559,7 +4098,7 @@
 ],
 "nombre": "Paris texas",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "pascucci": {
 "comunas": [
@@ -3577,6 +4116,14 @@
 "ultimo": "50% con Scotiabank",
 "visto": "2026-12-31"
 },
+"pasta-e-basta-rgs50": {
+"comunas": [
+"Las Condes"
+],
+"nombre": "Pasta e Basta |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
+},
 "pastamore": {
 "comunas": [
 "Vitacura"
@@ -3585,11 +4132,19 @@
 "ultimo": "50% con BICE",
 "visto": "2027-01-01"
 },
+"pastamore-rgs50": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "Pastamore |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
+},
 "paula-benitez": {
 "comunas": [],
 "nombre": "Paula Benitez",
 "ultimo": "30% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "pedro-es-una-pizza": {
 "comunas": [
@@ -3605,7 +4160,7 @@
 ],
 "nombre": "Peluquería Francesa",
 "ultimo": "40% con Banco de Chile",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "peru-gustoso": {
 "comunas": [
@@ -3629,7 +4184,7 @@
 ],
 "nombre": "Petit",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "pez-de-oro": {
 "comunas": [
@@ -3647,6 +4202,14 @@
 "ultimo": "10% con Tarjeta Vecino Providencia",
 "visto": "2027-01-01"
 },
+"pf-chang-s": {
+"comunas": [
+"Las Condes"
+],
+"nombre": "PF Chang's",
+"ultimo": "40% con Cencosud Scotiabank",
+"visto": "2027-01-01"
+},
 "pf-changs": {
 "comunas": [
 "Las Condes"
@@ -3660,11 +4223,22 @@
 "Vitacura"
 ],
 "nombre": "Piegari",
-"ultimo": "40% con Santander",
+"ultimo": "50% con Cencosud Scotiabank",
+"visto": "2027-01-01"
+},
+"piegari-rgs50": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "Piegari |RGS50",
+"ultimo": "50% con Scotiabank",
 "visto": "2027-01-01"
 },
 "pizzeria-capri": {
-"comunas": [],
+"comunas": [
+"Lo Barnechea",
+"Vitacura"
+],
 "nombre": "Pizzería Capri",
 "ultimo": "40% con BICE",
 "visto": "2027-01-01"
@@ -3674,8 +4248,24 @@
 "Vitacura"
 ],
 "nombre": "Pizzeria Popular",
-"ultimo": "50% con Banco Ripley",
-"visto": "2026-12-31"
+"ultimo": "50% con Cencosud Scotiabank",
+"visto": "2027-01-01"
+},
+"pizzeria-popular-rgs25": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "Pizzeria Popular |RGS25",
+"ultimo": "25% con Scotiabank",
+"visto": "2027-01-01"
+},
+"pizzeria-popular-rgs50": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "Pizzeria Popular |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
 },
 "pizzeria-roma-justo": {
 "comunas": [
@@ -3691,7 +4281,7 @@
 ],
 "nombre": "Poga",
 "ultimo": "40% con Banco Security",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "poga-heladeria": {
 "comunas": [
@@ -3709,7 +4299,7 @@
 ],
 "nombre": "Pollería Loret´s",
 "ultimo": "20% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "pollo-rey": {
 "comunas": [
@@ -3739,6 +4329,22 @@
 "ultimo": "50% con Banco Consorcio",
 "visto": "2026-12-31"
 },
+"pomeriggio-rgs50": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "Pomeriggio |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
+},
+"porfirio": {
+"comunas": [
+"Providencia"
+],
+"nombre": "Porfirio",
+"ultimo": "40% con Banco de Chile",
+"visto": "2027-01-01"
+},
 "portokali": {
 "comunas": [
 "Vitacura"
@@ -3755,6 +4361,14 @@
 "ultimo": "50% con Scotiabank",
 "visto": "2026-12-31"
 },
+"positano-caffe-cucina-rgs50": {
+"comunas": [
+"Colina"
+],
+"nombre": "Positano Caffè & Cucina |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
+},
 "pristino": {
 "comunas": [
 "Vitacura"
@@ -3763,13 +4377,29 @@
 "ultimo": "50% con Banco de Chile",
 "visto": "2026-12-31"
 },
+"pristino-restaurante": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "Prístino Restaurante",
+"ultimo": "40% con BCI",
+"visto": "2027-01-01"
+},
+"pristino-rgs25": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "Prístino |RGS25",
+"ultimo": "25% con Scotiabank",
+"visto": "2027-01-01"
+},
 "provincia": {
 "comunas": [
 "Las Condes"
 ],
 "nombre": "Provincia",
 "ultimo": "20% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "psiquis-bar": {
 "comunas": [
@@ -3794,6 +4424,14 @@
 "nombre": "QB Restaurant Bar",
 "ultimo": "30% con Banco de Chile",
 "visto": "2026-12-31"
+},
+"qb-restaurante": {
+"comunas": [
+"Las Condes"
+],
+"nombre": "QB restaurante",
+"ultimo": "40% con Santander",
+"visto": "2027-01-01"
 },
 "quercus": {
 "comunas": [
@@ -3824,6 +4462,14 @@
 "nombre": "Ré",
 "ultimo": "50% con Scotiabank",
 "visto": "2026-12-31"
+},
+"re-rgs50": {
+"comunas": [
+"Las Condes"
+],
+"nombre": "Ré |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
 },
 "red2one": {
 "comunas": [
@@ -3866,6 +4512,12 @@
 "ultimo": "20% con Banco de Chile",
 "visto": "2027-01-01"
 },
+"restaurante-shoo-gun": {
+"comunas": [],
+"nombre": "Restaurante Shoo Gun",
+"ultimo": "40% con BCI",
+"visto": "2027-01-01"
+},
 "restobar-bravos": {
 "comunas": [
 "Peñalolén"
@@ -3887,7 +4539,7 @@
 "Providencia"
 ],
 "nombre": "Rishtedar",
-"ultimo": "25% con Tarjeta Vecino Providencia",
+"ultimo": "40% con BCI",
 "visto": "2027-01-01"
 },
 "rocoto": {
@@ -3895,12 +4547,11 @@
 "Las Condes",
 "Providencia",
 "Santiago",
-"Vitacura",
-"Ñuñoa"
+"Vitacura"
 ],
 "nombre": "Rocoto",
-"ultimo": "40% con Banco Ripley",
-"visto": "2026-12-31"
+"ultimo": "40% con CMR Falabella",
+"visto": "2027-01-01"
 },
 "roggendorf": {
 "comunas": [
@@ -3914,9 +4565,9 @@
 "comunas": [
 "Colina"
 ],
-"nombre": "Rolls Sushi Nikkei",
+"nombre": "Rolls Sushi & Nikkei",
 "ultimo": "40% con Banco de Chile",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "romaria-pizzeria": {
 "comunas": [
@@ -3935,25 +4586,19 @@
 "visto": "2027-01-01"
 },
 "roof-burger": {
-"comunas": [
-"Colina",
-"La Florida",
-"Las Condes",
-"Peñalolén",
-"Vitacura"
-],
+"comunas": [],
 "nombre": "Roof Burger",
-"ultimo": "50% con Scotiabank",
-"visto": "2026-12-31"
+"ultimo": "20% con BCI",
+"visto": "2027-01-01"
 },
 "rossie-la-loca": {
 "comunas": [
 "La Reina",
 "Providencia"
 ],
-"nombre": "Rossie La loca",
-"ultimo": "40% con Banco Ripley",
-"visto": "2026-12-31"
+"nombre": "Rossie la loca",
+"ultimo": "40% con Itaú",
+"visto": "2027-01-01"
 },
 "route-66": {
 "comunas": [
@@ -3969,7 +4614,7 @@
 ],
 "nombre": "Ruca Bar",
 "ultimo": "40% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "rugendas": {
 "comunas": [
@@ -3978,6 +4623,14 @@
 "nombre": "Rugendas",
 "ultimo": "40% con BCI",
 "visto": "2026-12-31"
+},
+"rustik-coffee": {
+"comunas": [
+"Providencia"
+],
+"nombre": "Rustik Coffee",
+"ultimo": "40% con CMR Falabella",
+"visto": "2027-01-01"
 },
 "ruta-41": {
 "comunas": [
@@ -4009,7 +4662,7 @@
 ],
 "nombre": "Sabor & Aroma",
 "ultimo": "40% con Cencosud Scotiabank",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "sabor-x2": {
 "comunas": [
@@ -4026,6 +4679,22 @@
 ],
 "nombre": "Sabor y Aroma",
 "ultimo": "50% con BICE",
+"visto": "2027-01-01"
+},
+"sabor-y-aroma-rgs25": {
+"comunas": [
+"Lo Barnechea"
+],
+"nombre": "Sabor y Aroma |RGS25",
+"ultimo": "25% con Scotiabank",
+"visto": "2027-01-01"
+},
+"sabor-y-aroma-rgs50": {
+"comunas": [
+"Lo Barnechea"
+],
+"nombre": "Sabor y Aroma |RGS50",
+"ultimo": "50% con Scotiabank",
 "visto": "2027-01-01"
 },
 "sabores-del-aji-seco": {
@@ -4078,7 +4747,7 @@
 "Ñuñoa"
 ],
 "nombre": "Sakura",
-"ultimo": "40% con Santander",
+"ultimo": "40% con Banco de Chile",
 "visto": "2027-01-01"
 },
 "sanbar": {
@@ -4095,17 +4764,18 @@
 ],
 "nombre": "Sanguchería Gorilas",
 "ultimo": "20% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "santa-brasa": {
 "comunas": [
 "La Reina",
 "Las Condes",
+"Lo Barnechea",
 "Providencia",
 "Vitacura"
 ],
 "nombre": "Santa Brasa",
-"ultimo": "25% con Tarjeta Vecino Las Condes",
+"ultimo": "40% con Banco de Chile",
 "visto": "2027-01-01"
 },
 "santa-hamburguesa": {
@@ -4156,6 +4826,14 @@
 "ultimo": "50% con Scotiabank",
 "visto": "2026-12-31"
 },
+"sicily-pizzeria": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "Sicily Pizzería",
+"ultimo": "40% con CMR Falabella",
+"visto": "2027-01-01"
+},
 "sienna-bakery": {
 "comunas": [
 "Las Condes",
@@ -4178,8 +4856,8 @@
 "Providencia"
 ],
 "nombre": "Siete Negronis",
-"ultimo": "40% con Banco de Chile",
-"visto": "2026-12-31"
+"ultimo": "40% con Cencosud Scotiabank",
+"visto": "2027-01-01"
 },
 "social-bar": {
 "comunas": [
@@ -4189,6 +4867,14 @@
 "ultimo": "40% con Santander",
 "visto": "2026-12-31"
 },
+"sociedad-0306": {
+"comunas": [
+"Providencia"
+],
+"nombre": "Sociedad 0306",
+"ultimo": "40% con Santander",
+"visto": "2027-01-01"
+},
 "soho-thai": {
 "comunas": [
 "Las Condes",
@@ -4196,7 +4882,7 @@
 ],
 "nombre": "Soho Thai",
 "ultimo": "50% con Scotiabank",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "sol-sublime": {
 "comunas": [
@@ -4231,19 +4917,19 @@
 "Ñuñoa"
 ],
 "nombre": "Starbucks",
-"ultimo": "50% con BCI",
-"visto": "2026-12-31"
+"ultimo": "30% con Banco de Chile",
+"visto": "2027-01-01"
 },
 "streat-burger": {
 "comunas": [],
 "nombre": "Streat Burger",
 "ultimo": "40% con Santander",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "street-wrap": {
 "comunas": [],
 "nombre": "Street Wrap",
-"ultimo": "40% con BICE",
+"ultimo": "50% con Banco Security",
 "visto": "2027-01-01"
 },
 "suburbia": {
@@ -4264,7 +4950,13 @@
 "comunas": [],
 "nombre": "Sushi Bless",
 "ultimo": "40% con Itaú",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
+},
+"sushi-blues": {
+"comunas": [],
+"nombre": "Sushi Blues",
+"ultimo": "40% con CMR Falabella",
+"visto": "2027-01-01"
 },
 "sushi-nikkei-17": {
 "comunas": [
@@ -4340,7 +5032,6 @@
 "Cerrillos",
 "La Reina",
 "Las Condes",
-"Puente Alto",
 "Santiago"
 ],
 "nombre": "Take a wok",
@@ -4359,7 +5050,7 @@
 "comunas": [],
 "nombre": "Taller Harris",
 "ultimo": "20% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "tamashi-justo": {
 "comunas": [
@@ -4378,7 +5069,7 @@
 ],
 "nombre": "Tanaka",
 "ultimo": "40% con Itaú",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "tanta": {
 "comunas": [
@@ -4387,7 +5078,7 @@
 ],
 "nombre": "Tanta",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "tapas-y-birra-terrazas-san-cristobal": {
 "comunas": [
@@ -4408,15 +5099,23 @@
 "Vitacura"
 ],
 "nombre": "Taringa",
-"ultimo": "40% con Banco Ripley",
-"visto": "2026-12-31"
+"ultimo": "40% con CMR Falabella",
+"visto": "2027-01-01"
+},
+"taringa-rgs50": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "Taringa |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
 },
 "taringuita-mall-sport": {
 "comunas": [
 "Las Condes"
 ],
 "nombre": "Taringuita Mall Sport",
-"ultimo": "20% con Banco de Chile",
+"ultimo": "40% con Cencosud Scotiabank",
 "visto": "2027-01-01"
 },
 "tataki-justo": {
@@ -4461,7 +5160,7 @@
 ],
 "nombre": "Tera",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "tere-young": {
 "comunas": [
@@ -4484,7 +5183,7 @@
 "comunas": [],
 "nombre": "Terraza Ibiza",
 "ultimo": "20% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "texas-ribs": {
 "comunas": [
@@ -4492,7 +5191,7 @@
 ],
 "nombre": "Texas Ribs",
 "ultimo": "40% con Cencosud Scotiabank",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "texas-ribs-la-florida": {
 "comunas": [
@@ -4501,6 +5200,14 @@
 "nombre": "Texas Ribs La Florida",
 "ultimo": "25% con Scotiabank",
 "visto": "2026-12-31"
+},
+"texas-ribs-rgs25": {
+"comunas": [
+"La Florida"
+],
+"nombre": "Texas Ribs |RGS25",
+"ultimo": "25% con Scotiabank",
+"visto": "2027-01-01"
 },
 "thai-express": {
 "comunas": [
@@ -4554,7 +5261,7 @@
 ],
 "nombre": "The Elephant Coffee",
 "ultimo": "40% con Banco Security",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "the-elephant-coffee-chile": {
 "comunas": [
@@ -4573,6 +5280,12 @@
 "ultimo": "20% con Banco de Chile",
 "visto": "2026-12-31"
 },
+"the-greens": {
+"comunas": [],
+"nombre": "The Greens",
+"ultimo": "40% con BCI",
+"visto": "2027-01-01"
+},
 "the-loft": {
 "comunas": [
 "Las Condes"
@@ -4580,6 +5293,14 @@
 "nombre": "The Loft",
 "ultimo": "50% con Scotiabank",
 "visto": "2026-12-31"
+},
+"the-loft-rgs50": {
+"comunas": [
+"Las Condes"
+],
+"nombre": "The Loft |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
 },
 "the-tearapy-house": {
 "comunas": [
@@ -4594,8 +5315,8 @@
 "Maipú"
 ],
 "nombre": "Tigre Bravo",
-"ultimo": "40% con BCI",
-"visto": "2026-12-31"
+"ultimo": "40% con CMR Falabella",
+"visto": "2027-01-01"
 },
 "tirua-bar-restoran": {
 "comunas": [],
@@ -4626,8 +5347,8 @@
 "Ñuñoa"
 ],
 "nombre": "Tommy Beans",
-"ultimo": "40% con Banco de Chile",
-"visto": "2026-12-31"
+"ultimo": "40% con CMR Falabella",
+"visto": "2027-01-01"
 },
 "tpm": {
 "comunas": [
@@ -4642,15 +5363,15 @@
 "comunas": [],
 "nombre": "Trattoria al Dente",
 "ultimo": "20% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "trattoria-santtino": {
 "comunas": [
 "Pudahuel"
 ],
 "nombre": "Trattoria Santtino",
-"ultimo": "20% con Banco de Chile",
-"visto": "2026-12-31"
+"ultimo": "40% con Cencosud Scotiabank",
+"visto": "2027-01-01"
 },
 "tres-valles-restaurant": {
 "comunas": [],
@@ -4666,13 +5387,21 @@
 "ultimo": "40% con BICE",
 "visto": "2027-01-01"
 },
+"tributo-rgs50": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "Tributo |RGS50",
+"ultimo": "50% con Scotiabank",
+"visto": "2027-01-01"
+},
 "tropicalia": {
 "comunas": [
 "Vitacura"
 ],
 "nombre": "Tropicalia",
-"ultimo": "40% con Banco Ripley",
-"visto": "2026-12-31"
+"ultimo": "40% con CMR Falabella",
+"visto": "2027-01-01"
 },
 "tropicalia-beer-garden": {
 "comunas": [
@@ -4685,7 +5414,6 @@
 "udon": {
 "comunas": [
 "Las Condes",
-"Lo Barnechea",
 "Providencia"
 ],
 "nombre": "Udon",
@@ -4698,6 +5426,12 @@
 ],
 "nombre": "Umai Sushi Fusion & Nikkei",
 "ultimo": "20% con Banco de Chile",
+"visto": "2027-01-01"
+},
+"umami-nikkei": {
+"comunas": [],
+"nombre": "Umami Nikkei",
+"ultimo": "40% con CMR Falabella",
 "visto": "2027-01-01"
 },
 "uncle-fletch": {
@@ -4725,10 +5459,11 @@
 },
 "vapiano": {
 "comunas": [
+"Las Condes",
 "Providencia"
 ],
 "nombre": "Vapiano",
-"ultimo": "40% con Santander",
+"ultimo": "40% con CMR Falabella",
 "visto": "2027-01-01"
 },
 "varsovienne": {
@@ -4751,7 +5486,7 @@
 "comunas": [],
 "nombre": "Vendetta",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "verde-sazon": {
 "comunas": [
@@ -4759,7 +5494,7 @@
 ],
 "nombre": "Verde Sazón",
 "ultimo": "40% con Banco de Chile",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "viasanto": {
 "comunas": [
@@ -4774,8 +5509,16 @@
 "Las Condes"
 ],
 "nombre": "Vicenzo",
-"ultimo": "50% con Scotiabank",
-"visto": "2026-12-31"
+"ultimo": "40% con Cencosud Scotiabank",
+"visto": "2027-01-01"
+},
+"vicenzo-rgs25": {
+"comunas": [
+"Las Condes"
+],
+"nombre": "Vicenzo |RGS25",
+"ultimo": "25% con Scotiabank",
+"visto": "2027-01-01"
 },
 "vinolia": {
 "comunas": [
@@ -4791,7 +5534,7 @@
 ],
 "nombre": "Vitali´s",
 "ultimo": "40% con Banco de Chile",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "wayk-u": {
 "comunas": [
@@ -4806,8 +5549,8 @@
 "La Florida"
 ],
 "nombre": "Wayna",
-"ultimo": "50% con BancoEstado",
-"visto": "2026-12-31"
+"ultimo": "40% con BCI",
+"visto": "2027-01-01"
 },
 "wayna-cevicheria": {
 "comunas": [
@@ -4815,7 +5558,7 @@
 ],
 "nombre": "Wayna Cevicheria",
 "ultimo": "40% con Cencosud Scotiabank",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "wayna-cevicheria-by-kechua": {
 "comunas": [
@@ -4846,7 +5589,7 @@
 ],
 "nombre": "Wendys",
 "ultimo": "30% con BCI",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "wenger-haus": {
 "comunas": [
@@ -4880,12 +5623,20 @@
 "ultimo": "40% con Santander",
 "visto": "2027-01-01"
 },
+"xolos-barra-mexicana": {
+"comunas": [
+"Las Condes"
+],
+"nombre": "Xolos Barra Mexicana",
+"ultimo": "40% con Cencosud Scotiabank",
+"visto": "2027-01-01"
+},
 "yma": {
 "comunas": [
 "Vitacura"
 ],
 "nombre": "YMA",
-"ultimo": "40% con BICE",
+"ultimo": "50% con Scotiabank",
 "visto": "2027-01-01"
 },
 "yma-by-coca": {
@@ -4902,13 +5653,13 @@
 ],
 "nombre": "YMA By Cocoa",
 "ultimo": "50% con Banco de Chile",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "yogen-fruz": {
 "comunas": [],
 "nombre": "Yogen Fruz",
 "ultimo": "40% con CMR Falabella",
-"visto": "2026-12-31"
+"visto": "2027-01-01"
 },
 "yokono-sushi": {
 "comunas": [
@@ -4927,12 +5678,36 @@
 "ultimo": "40% con Banco de Chile",
 "visto": "2026-12-31"
 },
+"zulu": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "Zulu",
+"ultimo": "40% con CMR Falabella",
+"visto": "2027-01-01"
+},
 "zulu-bar": {
 "comunas": [
 "Vitacura"
 ],
 "nombre": "ZULU bar",
 "ultimo": "30% con Itaú",
+"visto": "2027-01-01"
+},
+"zulu-rgs25": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "Zulú |RGS25",
+"ultimo": "25% con Scotiabank",
+"visto": "2027-01-01"
+},
+"zulu-rgs50": {
+"comunas": [
+"Vitacura"
+],
+"nombre": "Zulú |RGS50",
+"ultimo": "50% con Scotiabank",
 "visto": "2027-01-01"
 }
 }

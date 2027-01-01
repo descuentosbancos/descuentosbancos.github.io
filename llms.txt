@@ -1,18 +1,21 @@
 # DescuentosBancos
 
-> Sitio independiente y gratuito que reúne los descuentos en restaurantes, cafés y delivery que publican los bancos y tarjetas de Chile para Santiago, por día, banco y comuna. Los datos se leen de los sitios oficiales de cada banco. Actualizado al 1 de enero: 233 descuentos vigentes.
+> Sitio independiente y gratuito que reúne los descuentos en restaurantes, cafés y delivery que publican los bancos y tarjetas de Chile para Santiago, por día, banco y comuna. Los datos se leen de los sitios oficiales de cada banco. Actualizado al 1 de enero: 668 descuentos vigentes.
 
 Sin afiliación con los bancos. El porcentaje es el máximo y puede variar según tarjeta o local.
 
 ## Resumen por banco (enero 2027)
 
+- [CMR Falabella](https://descuentosbancos.cl/cmr-falabella/): 85 descuentos, 82 de 40% o más, máximo 40%, día con más: martes
+- [Scotiabank](https://descuentosbancos.cl/scotiabank/): 68 descuentos, 52 de 40% o más, máximo 50%, día con más: martes
 - [BICE](https://descuentosbancos.cl/bice/): 55 descuentos, 51 de 40% o más, máximo 50%, día con más: jueves
-- [Santander](https://descuentosbancos.cl/santander/): 28 descuentos, 25 de 40% o más, máximo 50%, día con más: martes
-- [Banco Ripley](https://descuentosbancos.cl/banco-ripley/): 12 descuentos, 11 de 40% o más, máximo 40%, día con más: jueves
-- [CMR Falabella](https://descuentosbancos.cl/cmr-falabella/): 8 descuentos, 8 de 40% o más, máximo 40%, día con más: miércoles
-- [Itaú](https://descuentosbancos.cl/itau/): 6 descuentos, 2 de 40% o más, máximo 40%, día con más: jueves
-- [Banco de Chile](https://descuentosbancos.cl/banco-de-chile/): 98 descuentos, 1 de 40% o más, máximo 40%, día con más: martes
-- [BCI](https://descuentosbancos.cl/bci/): 1 descuentos, 1 de 40% o más, máximo 40%, día con más: martes
+- [Banco Security](https://descuentosbancos.cl/banco-security/): 51 descuentos, 50 de 40% o más, máximo 50%, día con más: jueves
+- [Santander](https://descuentosbancos.cl/santander/): 53 descuentos, 49 de 40% o más, máximo 50%, día con más: martes
+- [BCI](https://descuentosbancos.cl/bci/): 84 descuentos, 45 de 40% o más, máximo 50%, día con más: martes
+- [Cencosud Scotiabank](https://descuentosbancos.cl/cencosud-scotiabank/): 43 descuentos, 37 de 40% o más, máximo 50%, día con más: jueves
+- [Banco de Chile](https://descuentosbancos.cl/banco-de-chile/): 144 descuentos, 33 de 40% o más, máximo 50%, día con más: martes
+- [Itaú](https://descuentosbancos.cl/itau/): 33 descuentos, 27 de 40% o más, máximo 40%, día con más: martes
+- [Banco Ripley](https://descuentosbancos.cl/banco-ripley/): 27 descuentos, 20 de 40% o más, máximo 40%, día con más: jueves
 
 ## Páginas
 
@@ -27,18 +30,26 @@ Sin afiliación con los bancos. El porcentaje es el máximo y puede variar segú
 - [Descuentos en restaurantes los viernes](https://descuentosbancos.cl/viernes/)
 - [Descuentos en restaurantes los sábados](https://descuentosbancos.cl/sabado/)
 - [Descuentos en restaurantes los domingos](https://descuentosbancos.cl/domingo/)
-- [Descuentos en restaurantes en Providencia](https://descuentosbancos.cl/providencia/)
-- [Descuentos en restaurantes en Las Condes](https://descuentosbancos.cl/las-condes/)
 - [Descuentos en restaurantes en Vitacura](https://descuentosbancos.cl/vitacura/)
+- [Descuentos en restaurantes en Las Condes](https://descuentosbancos.cl/las-condes/)
+- [Descuentos en restaurantes en Providencia](https://descuentosbancos.cl/providencia/)
 - [Descuentos en restaurantes en Lo Barnechea](https://descuentosbancos.cl/lo-barnechea/)
 - [Descuentos en restaurantes en Santiago](https://descuentosbancos.cl/santiago/)
 - [Descuentos en restaurantes en La Reina](https://descuentosbancos.cl/la-reina/)
-- [Descuentos en restaurantes en Ñuñoa](https://descuentosbancos.cl/nunoa/)
 - [Descuentos en restaurantes en La Florida](https://descuentosbancos.cl/la-florida/)
+- [Descuentos en restaurantes en Ñuñoa](https://descuentosbancos.cl/nunoa/)
 - [Descuentos en restaurantes en Peñalolén](https://descuentosbancos.cl/penalolen/)
-- [Descuentos en restaurantes en Maipú](https://descuentosbancos.cl/maipu/)
 - [Descuentos en restaurantes en Colina](https://descuentosbancos.cl/colina/)
+- [Descuentos en restaurantes en Maipú](https://descuentosbancos.cl/maipu/)
 - [Descuentos en restaurantes en Huechuraba](https://descuentosbancos.cl/huechuraba/)
+- [Descuentos en restaurantes en San Miguel](https://descuentosbancos.cl/san-miguel/)
+- [Descuentos en restaurantes en Independencia](https://descuentosbancos.cl/independencia/)
+- [Descuentos en restaurantes en Puente Alto](https://descuentosbancos.cl/puente-alto/)
+- [Descuentos en restaurantes en Cerrillos](https://descuentosbancos.cl/cerrillos/)
+- [Descuentos en restaurantes en San Bernardo](https://descuentosbancos.cl/san-bernardo/)
+- [Descuentos en restaurantes en Estación Central](https://descuentosbancos.cl/estacion-central/)
+- [Descuentos en restaurantes en Quilicura](https://descuentosbancos.cl/quilicura/)
+- [Descuentos en restaurantes en Recoleta](https://descuentosbancos.cl/recoleta/)
 
 ## Otros
 
