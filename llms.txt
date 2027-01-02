@@ -1,12 +1,12 @@
 # DescuentosBancos
 
-> Sitio independiente y gratuito que reúne los descuentos en restaurantes, cafés y delivery que publican los bancos y tarjetas de Chile para Santiago, por día, banco y comuna. Los datos se leen de los sitios oficiales de cada banco. Actualizado al 2 de enero: 710 descuentos vigentes.
+> Sitio independiente y gratuito que reúne los descuentos en restaurantes, cafés y delivery que publican los bancos y tarjetas de Chile para Santiago, por día, banco y comuna. Los datos se leen de los sitios oficiales de cada banco. Actualizado al 2 de enero: 709 descuentos vigentes.
 
 Sin afiliación con los bancos. El porcentaje es el máximo y puede variar según tarjeta o local.
 
 ## Resumen por banco (enero 2027)
 
-- [CMR Falabella](https://descuentosbancos.cl/cmr-falabella/): 85 descuentos, 82 de 40% o más, máximo 40%, día con más: martes
+- [CMR Falabella](https://descuentosbancos.cl/cmr-falabella/): 84 descuentos, 81 de 40% o más, máximo 40%, día con más: martes
 - [Scotiabank](https://descuentosbancos.cl/scotiabank/): 68 descuentos, 52 de 40% o más, máximo 50%, día con más: martes
 - [Banco Ripley](https://descuentosbancos.cl/banco-ripley/): 63 descuentos, 51 de 40% o más, máximo 50%, día con más: jueves
 - [BICE](https://descuentosbancos.cl/bice/): 54 descuentos, 50 de 40% o más, máximo 50%, día con más: jueves
